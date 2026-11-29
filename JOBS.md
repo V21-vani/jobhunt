@@ -1,38 +1,49 @@
 # Fresh remote & paid internships / jobs
 
-_Updated 2026-11-29 14:41 UTC · 549 active · 12 new this run · 3399 raw listings scanned_
+_Updated 2026-11-29 23:26 UTC · 532 active · 11 new this run · 3347 raw listings scanned_
 
 ## New this run
 
 | Role | Company | Location | Pay (paid?) | Source | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Business Development (Sales) | Kartavya Technology Actively hiring | Work from home | ₹ 15,000 - 60,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-business-development-sales-internship-at-kartavya-technology1795952930) |
-| Cyber Security | Evolvra Actively hiring | Work from home | ₹ 9,500 - 20,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-cyber-security-internship-at-evolvra1795928655) |
-| Java Development | Diffzene Actively hiring | Work from home | ₹ 12,000 - 25,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-java-development-internship-at-diffzene1795927981) |
-| Web Development | Diffzene Actively hiring | Work from home | ₹ 12,000 - 25,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-web-development-internship-at-diffzene1795927950) |
-| Machine Learning | Diffzene Actively hiring | Work from home | ₹ 12,000 - 25,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-diffzene1795928002) |
-| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-29 | [Apply](https://www.fresheroffcampus.com/bank-of-america-off-campus-fresher/) |
-| Data Entry / Tamil Voice Process / Fresher (Chennai) | Takecare Manpower Services | Chennai(Thoraipakkam +1), India | 125000.0-250000.0 INR/yearly (yes) | jobspy/naukri | 2026-11-29 | [Apply](https://www.naukri.com/job-listings-data-entry-tamil-voice-process-fresher-chennai-takecare-manpower-services-chennai-0-to-1-years-291126003551) |
-| Data Entry / Tamil Voice Process / Fresher (Chennai) | Takecare Manpower Services | Chennai(Thousand Lights +3), India | 125000.0-250000.0 INR/yearly (yes) | jobspy/naukri | 2026-11-29 | [Apply](https://www.naukri.com/job-listings-data-entry-tamil-voice-process-fresher-chennai-takecare-manpower-services-chennai-0-to-1-years-291126003550) |
-| Web Developer Intern | We-intern | Remote, India | 10000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-28 | [Apply](https://in.indeed.com/viewjob?jk=a5e575448aa1ece0) |
-| Trainee Software Engineer (Freshers) | ARKMINDS INFOTECH PRIVATE LIMITED | TN, India | 18000.0-30000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-28 | [Apply](https://in.indeed.com/viewjob?jk=820f1fef303b774b) |
-| Artificial Intelligence Engineer | Thinkwell Education Private Limited | MP, India | 10000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-25 | [Apply](https://in.indeed.com/viewjob?jk=ba303357bba1b516) |
-| Full Stack Developer Intern | Crestclimber Software Solutions | TN, India | 3000.0-3000.0 INR/yearly (yes) | jobspy/indeed | 2026-11-24 | [Apply](https://in.indeed.com/viewjob?jk=71cd5c4a1542312c) |
+| Remote Sales (Medical - B2B) | LOV-H-ER | Work from home | ₹ 1,000 - 10,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-remote-sales-medical-b2b-internship-at-lov-h-er1795580856) |
+| Inside Sales (Medical Industry) | Qualitymind Private Limited | Work from home | ₹ 1,000 - 10,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-inside-sales-medical-industry-internship-at-qualitymind-private-limited1795436766) |
+| Content Writing | Quantazone Actively hiring | Work from home | ₹ 10,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-content-writing-internship-at-quantazone1795967628) |
+| HR Internship | The Cyberhost | - | - (yes) | Unstop | 2026-11-29 | [Apply](https://unstop.com/internships/hr-internship-the-cyberhost-1834996) |
+| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-29 | [Apply](https://www.fresheroffcampus.com/honeywell-off-campus-fresher/) |
+| Artificial Intelligence & Machine Learning Intern | Nexvia Technologies Pvt Ltd | TS, India | 15000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-29 | [Apply](https://in.indeed.com/viewjob?jk=8e92259c79d1fcdb) |
+| Social Media Intern | Sosocius | Remote, India | 5000.0-7000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-29 | [Apply](https://in.indeed.com/viewjob?jk=8ec9ddb0d621a944) |
+| Full Stack Developer – Fresher Program | AltissAdvance Technologies Private Limited | MH, India | 6500.0-6500.0 INR/monthly (yes) | jobspy/indeed | 2026-11-29 | [Apply](https://in.indeed.com/viewjob?jk=b0894c95068cffaf) |
+| Junior Software Developer (.NET / React) - Fresher | Tdxsystems Technologies Services | Noida, India | 120000.0-240000.0 INR/yearly (yes) | jobspy/naukri | 2026-11-29 | [Apply](https://www.naukri.com/job-listings-junior-software-developer-net-react-fresher-tdxsystems-technologies-services-noida-0-to-1-years-301126000918) |
+| Inside sales Trainee | Protovec Technologies | MH, India | 20000.0-30000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-28 | [Apply](https://in.indeed.com/viewjob?jk=fd0152d38ff789f6) |
+| Graduate Engineering Trainee (GET) | Rishabh Enterprises HVAC&R PVT LTD | TN, India | 15000.0-17000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-25 | [Apply](https://in.indeed.com/viewjob?jk=f64c1e6a71f6e11e) |
 
 ## All active (newest first)
 
 | Role | Company | Location | Pay (paid?) | Source | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Remote Sales (Medical - B2B) | LOV-H-ER | Work from home | ₹ 1,000 - 10,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-remote-sales-medical-b2b-internship-at-lov-h-er1795580856) |
+| Inside Sales (Medical Industry) | Qualitymind Private Limited | Work from home | ₹ 1,000 - 10,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-inside-sales-medical-industry-internship-at-qualitymind-private-limited1795436766) |
+| Content Writing | Quantazone Actively hiring | Work from home | ₹ 10,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-content-writing-internship-at-quantazone1795967628) |
+| HR Internship | The Cyberhost | - | - (yes) | Unstop | 2026-11-29 | [Apply](https://unstop.com/internships/hr-internship-the-cyberhost-1834996) |
+| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-29 | [Apply](https://www.fresheroffcampus.com/capgemini-off-campus-fresher-2/) |
 | Business Development (Sales) | Kartavya Technology Actively hiring | Work from home | ₹ 15,000 - 60,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-business-development-sales-internship-at-kartavya-technology1795952930) |
 | Cyber Security | Evolvra Actively hiring | Work from home | ₹ 9,500 - 20,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-cyber-security-internship-at-evolvra1795928655) |
 | Java Development | Diffzene Actively hiring | Work from home | ₹ 12,000 - 25,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-java-development-internship-at-diffzene1795927981) |
 | Web Development | Diffzene Actively hiring | Work from home | ₹ 12,000 - 25,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-web-development-internship-at-diffzene1795927950) |
 | Machine Learning | Diffzene Actively hiring | Work from home | ₹ 12,000 - 25,000 /month (yes) | Internshala | 2026-11-29 | [Apply](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-diffzene1795928002) |
+| 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-29 | [Apply](https://freshershunt.in/deloitte-off-campus-drive-2027/) |
+| 👨‍🔧 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-29 | [Apply](https://www.fresheroffcampus.com/technipfmc-off-campus-2/) |
+| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-29 | [Apply](https://www.fresheroffcampus.com/honeywell-off-campus-fresher/) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-29 | [Apply](https://freshershunt.in/ltts-off-campus-drive-2027/) |
 | 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-29 | [Apply](https://www.fresheroffcampus.com/bank-of-america-off-campus-fresher/) |
 | Associate Network and Security Engineer (Trainee) | Corporate Infotech (CIPL) | Noida(Sector 138), India | 200000.0-225000.0 INR/yearly (yes) | jobspy/naukri | 2026-11-29 | [Apply](https://www.naukri.com/job-listings-associate-network-and-security-engineer-trainee-corporate-infotech-cipl-noida-0-to-0-years-011126003479) |
 | Data Entry / Tamil Voice Process / Fresher (Chennai) | Takecare Manpower Services | Chennai(Thoraipakkam +1), India | 125000.0-250000.0 INR/yearly (yes) | jobspy/naukri | 2026-11-29 | [Apply](https://www.naukri.com/job-listings-data-entry-tamil-voice-process-fresher-chennai-takecare-manpower-services-chennai-0-to-1-years-291126003551) |
 | Data Entry / Tamil Voice Process / Fresher (Chennai) | Takecare Manpower Services | Chennai(Thousand Lights +3), India | 125000.0-250000.0 INR/yearly (yes) | jobspy/naukri | 2026-11-29 | [Apply](https://www.naukri.com/job-listings-data-entry-tamil-voice-process-fresher-chennai-takecare-manpower-services-chennai-0-to-1-years-291126003550) |
+| Artificial Intelligence & Machine Learning Intern | Nexvia Technologies Pvt Ltd | TS, India | 15000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-29 | [Apply](https://in.indeed.com/viewjob?jk=8e92259c79d1fcdb) |
+| Social Media Intern | Sosocius | Remote, India | 5000.0-7000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-29 | [Apply](https://in.indeed.com/viewjob?jk=8ec9ddb0d621a944) |
+| Full Stack Developer – Fresher Program | AltissAdvance Technologies Private Limited | MH, India | 6500.0-6500.0 INR/monthly (yes) | jobspy/indeed | 2026-11-29 | [Apply](https://in.indeed.com/viewjob?jk=b0894c95068cffaf) |
+| Junior Software Developer (.NET / React) - Fresher | Tdxsystems Technologies Services | Noida, India | 120000.0-240000.0 INR/yearly (yes) | jobspy/naukri | 2026-11-29 | [Apply](https://www.naukri.com/job-listings-junior-software-developer-net-react-fresher-tdxsystems-technologies-services-noida-0-to-1-years-301126000918) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-28 | [Apply](https://freshershunt.in/deloitte-internship-2027/) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-28 | [Apply](https://freshershunt.in/infosys-off-campus-drive-2027/) |
 | Brand Management | Chandra Craft House Actively hiring | Work from home | ₹ 5,000 - 8,000 /month (yes) | Internshala | 2026-11-28 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-brand-management-internship-at-chandra-craft-house1795865125) |
@@ -48,9 +59,9 @@ _Updated 2026-11-29 14:41 UTC · 549 active · 12 new this run · 3399 raw listi
 | Curriculum Developer Intern (English / ELA) | Codingal | Bengaluru, India | 25000.0-25000.0 INR/monthly (yes) | jobspy/naukri | 2026-11-28 | [Apply](https://www.naukri.com/job-listings-curriculum-developer-intern-english-ela-codingal-bengaluru-0-to-1-years-281126014077) |
 | Curriculum Developer Intern (Math) | Codingal | Bengaluru, India | 25000.0-25000.0 INR/monthly (yes) | jobspy/naukri | 2026-11-28 | [Apply](https://www.naukri.com/job-listings-curriculum-developer-intern-math-codingal-bengaluru-0-to-1-years-281126014010) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-28 | [Apply](https://freshershunt.in/ea-internship-2027/) |
+| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-28 | [Apply](http://B.Tech/) |
 | 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-28 | [Apply](https://www.fresheroffcampus.com/accenture-hiring-associate/) |
 | FresherOffCampus Official Channel |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-28 | [Apply](https://t.me/fresheroffcampus/18362) |
-| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-28 | [Apply](http://B.Tech/) |
 | 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-28 | [Apply](https://www.fresheroffcampus.com/rockwell-automation-off-campus/) |
 | Accounts Payable Intern | SwissBorg | Remote - Europe Timezone | - (yes) | Arbeitnow | 2026-11-28 | [Apply](https://www.arbeitnow.ch/jobs/companies/swissborg/remote-accounts-payable-intern-268421) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-28 | [Apply](https://freshershunt.in/hcltech-mega-off-campus-drive-2026/) |
@@ -77,6 +88,7 @@ _Updated 2026-11-29 14:41 UTC · 549 active · 12 new this run · 3399 raw listi
 | Junior Software Developer | Reokart Internet | Hyderabad, Bengaluru, India | 350000.0-475000.0 INR/yearly (yes) | jobspy/naukri | 2026-11-28 | [Apply](https://www.naukri.com/job-listings-junior-software-developer-reokart-internet-hyderabad-bengaluru-0-to-2-years-221025023432) |
 | Web Developer Intern | We-intern | Remote, India | 10000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-28 | [Apply](https://in.indeed.com/viewjob?jk=a5e575448aa1ece0) |
 | Trainee Software Engineer (Freshers) | ARKMINDS INFOTECH PRIVATE LIMITED | TN, India | 18000.0-30000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-28 | [Apply](https://in.indeed.com/viewjob?jk=820f1fef303b774b) |
+| Inside sales Trainee | Protovec Technologies | MH, India | 20000.0-30000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-28 | [Apply](https://in.indeed.com/viewjob?jk=fd0152d38ff789f6) |
 | Junior Software Engineer with Accounting Experience (Mexico) | Sezzle | Anywhere in the World | - (yes) | WeWorkRemotely | 2026-11-27 | [Apply](https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-mexico) |
 | Junior Software Engineer with Accounting Experience (LATAM) | Sezzle | Anywhere in the World | - (yes) | WeWorkRemotely | 2026-11-27 | [Apply](https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-with-accounting-experience-latam) |
 | 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-27 | [Apply](https://www.fresheroffcampus.com/intel-off-campus-intern/) |
@@ -149,7 +161,6 @@ _Updated 2026-11-29 14:41 UTC · 549 active · 12 new this run · 3399 raw listi
 | QA Automation Engineer Intern (Java) | Sunhive Solutions | Bengaluru, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-11-26 | [Apply](https://www.naukri.com/job-listings-qa-automation-engineer-intern-java-sunhive-solutions-bengaluru-0-to-1-years-261126043085) |
 | React Developer Intern | Sunhive Solutions | Bengaluru, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-11-26 | [Apply](https://www.naukri.com/job-listings-react-developer-intern-sunhive-solutions-bengaluru-0-to-1-years-261126040905) |
 | 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-26 | [Apply](https://www.fresheroffcampus.com/shell-off-campus/) |
-| 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-26 | [Apply](https://freshershunt.in/deloitte-off-campus-drive-2027/) |
 | 👨‍💻 |  | - | - (yes) | Telegram/internshipupdatesfreshers | 2026-11-26 | [Apply](https://www.fresheroffcampus.com/amazon-hiring-fresher-2/) |
 | 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-26 | [Apply](https://www.fresheroffcampus.com/cognizant-off-campus-hiring-fresher/) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-26 | [Apply](https://freshershunt.in/infosys-off-campus-drive-2026/) |
@@ -241,6 +252,7 @@ _Updated 2026-11-29 14:41 UTC · 549 active · 12 new this run · 3399 raw listi
 | Desktop Support Engineer L1 | COREXPERT IT SOLUTION PVT. LTD. | MH, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-25 | [Apply](https://in.indeed.com/viewjob?jk=dd9f83f70cb0fd58) |
 | Graduate Trainee Engineer | Avasara Consulting | GJ, India | - (yes) | jobspy/indeed | 2026-11-25 | [Apply](https://in.indeed.com/viewjob?jk=c27c02d2758a4dfe) |
 | Artificial Intelligence Engineer | Thinkwell Education Private Limited | MP, India | 10000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-25 | [Apply](https://in.indeed.com/viewjob?jk=ba303357bba1b516) |
+| Graduate Engineering Trainee (GET) | Rishabh Enterprises HVAC&R PVT LTD | TN, India | 15000.0-17000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-25 | [Apply](https://in.indeed.com/viewjob?jk=f64c1e6a71f6e11e) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-24 | [Apply](https://freshershunt.in/oracle-support-engineer-2026/) |
 | Isomorph AI Is Hiring For Software Engineering Intern |  | - | - (yes) | Telegram/internfreak | 2026-11-24 | [Apply](https://www.linkedin.com/jobs/view/4494332025/) |
 | Part Time Consultant | Conscious Humanity Network Foundation Actively hiring | Work from home | ₹ 5,000 - 32,000 /month (yes) | Internshala | 2026-11-24 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-consultant-internship-at-conscious-humanity-network-foundation1795531770) |
@@ -314,7 +326,6 @@ _Updated 2026-11-29 14:41 UTC · 549 active · 12 new this run · 3399 raw listi
 | 📊 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-23 | [Apply](https://www.fresheroffcampus.com/phonepe-off-campus-2/) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-23 | [Apply](https://freshershunt.in/amazon-sde-1-2026/) |
 | 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-23 | [Apply](https://www.fresheroffcampus.com/equifax-off-campus/) |
-| 👨‍🔧 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-23 | [Apply](https://www.fresheroffcampus.com/technipfmc-off-campus-2/) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-23 | [Apply](https://freshershunt.in/siemens-internship-2027/) |
 | 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-23 | [Apply](https://www.fresheroffcampus.com/reliaquest-off-campus/) |
 | 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-23 | [Apply](https://www.fresheroffcampus.com/micron-off-campus/) |
@@ -383,12 +394,7 @@ _Updated 2026-11-29 14:41 UTC · 549 active · 12 new this run · 3399 raw listi
 | 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-22 | [Apply](https://www.fresheroffcampus.com/konecranes-off-campus/) |
 | Technical research intern | shantaquant technologies | TS, India | 3000.0-5000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-22 | [Apply](https://in.indeed.com/viewjob?jk=bea3616fd27ec470) |
 | AI Engineering Intern | Autosquad Technolgy Services Private Limited | TS, India | 5000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-22 | [Apply](https://in.indeed.com/viewjob?jk=bec38c3f3c8f16a0) |
-| Web Developer | Hubooze | Remote, India | 1000.0- INR/monthly (yes) | jobspy/indeed | 2026-11-22 | [Apply](https://in.indeed.com/viewjob?jk=c0d7302bc984f5df) |
-| Web Developer Intern | Indian Treats | Remote, India | 10000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-22 | [Apply](https://in.indeed.com/viewjob?jk=d6010ed3676116ef) |
-| Social media marketing intern | MAHASHANKH DESIGN AND TECHNOLOGY | Remote, India | 8000.0-23000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-22 | [Apply](https://in.indeed.com/viewjob?jk=012521cdabb4aa4d) |
-| Software Developer Intern | Aevorintai | Gurugram, India | 180000.0-240000.0 INR/yearly (yes) | jobspy/naukri | 2026-11-22 | [Apply](https://www.naukri.com/job-listings-software-developer-intern-aevorintai-gurugram-0-to-2-years-231126000095) |
 | Graduate Trainee Engineer - Electrical (Testing & Commissioning) | Narpavi enterprises | TN, India | 10000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-22 | [Apply](https://in.indeed.com/viewjob?jk=8f185c8245debc8a) |
-| 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-11-21 | [Apply](https://freshershunt.in/icertis-internship-2027/) |
 | 🚀 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-11-21 | [Apply](https://www.fresheroffcampus.com/deloitte-off-campus-3/) |
 | Portfolio Analytics | Fin Maverick Actively hiring | Work from home | ₹ 30,000 - 32,000 /month (yes) | Internshala | 2026-11-21 | [Apply](https://internshala.com/internship/detail/work-from-home-portfolio-analytics-internship-at-fin-maverick1795265072) |
 | Manual Testing | Humanity Founders Actively hiring | Work from home | ₹ 3,000 - 5,000 /month (yes) | Internshala | 2026-11-21 | [Apply](https://internshala.com/internship/detail/work-from-home-manual-testing-internship-at-humanity-founders1795250058) |
@@ -416,13 +422,6 @@ _Updated 2026-11-29 14:41 UTC · 549 active · 12 new this run · 3399 raw listi
 | HR Intern | Fortiv Solutions Private Limited | DD, India | 3000.0-5000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-21 | [Apply](https://in.indeed.com/viewjob?jk=401421df44b74d16) |
 | GET (PPC, HR, Design, Production, Sourcing & Purchase) | Prospect Engineering Works | MH, India | 20000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-21 | [Apply](https://in.indeed.com/viewjob?jk=7a38b231e6b09bb9) |
 | B.Tech Mechanical / Automobile Engineer – Freshers | A2Z Technical Institute Pvt Ltd | KL, India | 18000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-21 | [Apply](https://in.indeed.com/viewjob?jk=14428e01684830a5) |
-| Graduate Engineering Trainee (Technical Sales) | ABS RENEW POWER PVT. LTD | MH, India | 20000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-21 | [Apply](https://in.indeed.com/viewjob?jk=7c78b1c79eae1c0b) |
-| Graduate Engineer Trainee (Mechanical) | Velmurugan heavy engineering industries private limited | TN, India | 16000.0- INR/monthly (yes) | jobspy/indeed | 2026-11-21 | [Apply](https://in.indeed.com/viewjob?jk=8c524c81ffb32cf9) |
-| Civil Engineer Intern | Kaveri Foods & Beverages | WB, India | 6000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-21 | [Apply](https://in.indeed.com/viewjob?jk=8644976606062fca) |
-| Engineer Trainee | Lomienes Advanced Tech Solutions | TN, India | 180000.0-200000.0 INR/yearly (yes) | jobspy/indeed | 2026-11-21 | [Apply](https://in.indeed.com/viewjob?jk=09c22a87c9fc2678) |
-| Technical Mentor intern – Software Development | Human Intelligence Labs Private Limited | UP, India | 7000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-11-21 | [Apply](https://in.indeed.com/viewjob?jk=e14c3c5a2994cde7) |
-| Junior Machine Learning Executive | QuickHyre Actively hiring | Work from home | - (yes) | Internshala | 2026-11-20 | [Apply](https://internshala.com/job/detail/remote-junior-machine-learning-executive-job-at-quickhyre1795179479) |
-| AI/ML Engineering Intern (Generative AI, Agentic Systems & Cloud) | Logan Data | India | 10000.0-10000.0 INR/monthly (yes) | jobspy/naukri | 2026-11-20 | [Apply](https://www.naukri.com/job-listings-ai-ml-engineering-intern-generative-ai-agentic-systems-cloud-logan-data-andhra-pradesh-0-to-1-years-201126030204) |
 
 ## Source health
 
@@ -431,15 +430,15 @@ _Updated 2026-11-29 14:41 UTC · 549 active · 12 new this run · 3399 raw listi
 - **remoteok**: 100 fetched → 1 matched
 - **weworkremotely**: 125 fetched → 0 matched
 - **himalayas**: 100 fetched → 0 matched
-- **arbeitnow**: 900 fetched → 1 matched
-- **jobicy**: 128 fetched → 0 matched
+- **arbeitnow**: 900 fetched → 0 matched
+- **jobicy**: 127 fetched → 0 matched
 - **hn_whoishiring**: 377 fetched → 0 matched
 - **reddit**: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/forhire/new/.rss) → 0 matched
-- **telegram**: 100 fetched → 13 matched
-- **internshala**: 516 fetched → 39 matched
-- **unstop**: 60 fetched → 0 matched
+- **telegram**: 100 fetched → 14 matched
+- **internshala**: 515 fetched → 41 matched
+- **unstop**: 60 fetched → 2 matched
 - **yc**: 34 fetched → 0 matched
-- **jobspy**: 558 fetched → 121 matched
+- **jobspy**: 512 fetched → 103 matched
 - **rss**: 0 fetched → 0 matched
 - **interndoor**: 0 fetched → 0 matched
 - **wellfound**: 0 fetched → 0 matched
@@ -447,4 +446,4 @@ _Updated 2026-11-29 14:41 UTC · 549 active · 12 new this run · 3399 raw listi
 - **twitter**: 0 fetched → 0 matched
 - **linkedin_groups**: 0 fetched → 0 matched
 - **angellist**: 0 fetched → 0 matched
-- **ats**: 63/63 boards read, 0 newly dead, 4 known-dead skipped, 0 errors, 0 workday sites, 270 title-matched postings; 67 companies tracked → 0 matched
+- **ats**: 63/63 boards read, 0 newly dead, 4 known-dead skipped, 0 errors, 0 workday sites, 266 title-matched postings; 67 companies tracked → 0 matched
