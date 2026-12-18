@@ -12,7 +12,7 @@
   "paid": "yes",
   "id": "714330bb701e",
   "first_seen": "2026-10-18T22:09:13.603467+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "fdb7b70f54f3": {
   "source": "Telegram/freshershunt",
@@ -72,7 +72,7 @@
   "paid": "yes",
   "id": "688cd1b5466a",
   "first_seen": "2026-10-18T22:53:36.165594+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "104f56d7b1d4": {
   "source": "Jobicy",
@@ -87,7 +87,7 @@
   "paid": "yes",
   "id": "104f56d7b1d4",
   "first_seen": "2026-10-18T22:53:36.165594+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "a396d4f8e49d": {
   "source": "Telegram/fresheroffcampus",
@@ -117,7 +117,7 @@
   "paid": "yes",
   "id": "94c8ceebe415",
   "first_seen": "2026-10-21T16:14:18.067204+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "86b243ad633d": {
   "source": "jobspy/naukri",
@@ -297,7 +297,7 @@
   "paid": "yes",
   "id": "3082ada78b2a",
   "first_seen": "2026-10-29T22:09:18.936746+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "afc3a0933b0e": {
   "source": "Telegram/freshershunt",
@@ -463,21 +463,6 @@
   "id": "1d8b9b9fa418",
   "first_seen": "2026-11-06T13:22:53.782647+00:00",
   "last_seen": "2026-11-30T04:52:31.145441+00:00"
- },
- "3ff6170ff6b9": {
-  "source": "Internshala",
-  "title": "Python Development",
-  "company": "Evolvra Actively hiring",
-  "url": "https://internshala.com/internship/detail/work-from-home-python-development-internship-at-evolvra1793944915",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "₹ 12,000 - 25,000 /month",
-  "posted": "",
-  "text": "Python Development Evolvra Actively hiring Work from home ₹ 12,000 - 25,000 /month 3 Months As a Python Development intern at Evolvra, you will have the opportunity to work alongside our HTML CSS Python Django Machine Learning REST API Backend Development Information Technology Education Web Development Python/Django Machine Learning Software Development 1 week ago",
-  "paid": "yes",
-  "id": "3ff6170ff6b9",
-  "first_seen": "2026-11-06T13:22:53.782647+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
  },
  "bf467e0488eb": {
   "source": "Telegram/freshershunt",
@@ -944,21 +929,6 @@
   "first_seen": "2026-11-13T13:33:36.107872+00:00",
   "last_seen": "2026-11-19T14:50:21.850499+00:00"
  },
- "708d2ef37d43": {
-  "source": "jobspy/indeed",
-  "title": "AI Intern",
-  "company": "Manjari Technologies",
-  "url": "https://in.indeed.com/viewjob?jk=30304902962a834b",
-  "location": "MH, India",
-  "remote": null,
-  "pay": "8000.0-10000.0 INR/monthly",
-  "posted": "2026-11-13T00:00:00+00:00",
-  "text": "AI Intern - Gradii.ai (Manjiri Technologies Pvt Ltd) Build production AI that real candidates and recruiters use, from day one. JOB DETAILS * Department: Engineering (AI) * Role Type: Internship (Full-time) * Duration: 6 months, with a possible pre-placement offer (PPO) based on performance * Experience: Freshers welcome * Location: Pune (work from home until the new office opens) * Working Days: Monday to Saturday (2nd and 4th Saturdays off; 1st, 3rd and 5th Saturdays are working) * Working Hours: 10:00 AM to 7:00 PM * Accommodation & Food: Provided by the Company in Pune ABOUT THE COMPANY Ma",
-  "paid": "yes",
-  "id": "708d2ef37d43",
-  "first_seen": "2026-11-13T13:33:36.107872+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
  "bec2da67a9ec": {
   "source": "jobspy/indeed",
   "title": "AI/ML Intern",
@@ -1063,21 +1033,6 @@
   "id": "f7c41e85720a",
   "first_seen": "2026-11-13T13:33:36.107872+00:00",
   "last_seen": "2026-11-19T23:59:22.434393+00:00"
- },
- "c1bae28f78c9": {
-  "source": "jobspy/indeed",
-  "title": "Reel Scriptwriter Intern & Creative Strategist",
-  "company": "CWI studio",
-  "url": "https://in.indeed.com/viewjob?jk=42c22b3d41aaf465",
-  "location": "Remote, India",
-  "remote": true,
-  "pay": "20000.0-20001.0 INR/monthly",
-  "posted": "2026-11-12T00:00:00+00:00",
-  "text": "**About CWI Studio:** CWI Studio is an **AI-native product-engineering studio** that builds and runs its own AI-native products while engineering similar production-grade systems for clients. **Details:** * **Compensation**: ₹20K/month * **Location**: Remote * **Timing**: flexible * **Team type**: High-performance startup environment * **Mindset:** We’re open to fresh talent with the energy, curiosity, and ownership to build great products **Role: Reel Scriptwriter & Creative Strategist** * Write engaging, original and compelling scripts for short-form videos, especially Instagram Reels, YouTu",
-  "paid": "yes",
-  "id": "c1bae28f78c9",
-  "first_seen": "2026-11-13T13:33:36.107872+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
  },
  "edcebfd690a4": {
   "source": "jobspy/indeed",
@@ -1334,21 +1289,6 @@
   "first_seen": "2026-11-13T22:58:44.105177+00:00",
   "last_seen": "2026-11-19T14:50:21.850499+00:00"
  },
- "4e8a4e576273": {
-  "source": "Arbeitnow",
-  "title": "Jr. AI Engineer",
-  "company": "433",
-  "url": "https://www.arbeitnow.nl/jobs/companies/433/jr-ai-engineer-amsterdam-262980",
-  "location": "Amsterdam , Noord-Holland, Netherlands",
-  "remote": false,
-  "pay": "",
-  "posted": "2026-11-13T21:31:18+00:00",
-  "text": "Are you passionate about football and technology? This is your chance! At 433, we are looking for a Junior AI Engineer to join our AI team. WE ARE 433 With almost 80 million followers and over 5 billion impressions per month, 433 is the home of football on social media. We create and share the best football content across all platforms, worldwide. Our massive fanbase includes more than 15,000 professional football players, among them Cristiano Ronaldo, Kylian Mbappé, and Erling Haaland. From our headquarters in Amsterdam, we bring locker room humor and pure football passion to fans all around ",
-  "paid": "yes",
-  "id": "4e8a4e576273",
-  "first_seen": "2026-11-14T03:52:23.848022+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
  "7a643f4fedff": {
   "source": "jobspy/indeed",
   "title": "SEO Intern/Executive",
@@ -1378,51 +1318,6 @@
   "id": "8fb7992f243c",
   "first_seen": "2026-11-14T03:52:23.848022+00:00",
   "last_seen": "2026-11-19T23:59:22.434393+00:00"
- },
- "499b05233b66": {
-  "source": "jobspy/indeed",
-  "title": "Research Analyst Intern - Industrial Advisory",
-  "company": "GreenTree Global",
-  "url": "https://in.indeed.com/viewjob?jk=b95452432b517b2f",
-  "location": "UP, India",
-  "remote": null,
-  "pay": "10000.0-15000.0 INR/monthly",
-  "posted": "2026-11-12T00:00:00+00:00",
-  "text": "**Location:** Delhi NCR **Organisation:** GreenTree Global **Department:** Policy and Advisory Services **Conversion:** Possible full-time role, **subject to performance review at the end of 6 months** **About the Role:** GreenTree Global’s Policy and Advisory Services team is looking for a motivated and curious intern to support advisory assignments for government ministries, development agencies, and utilities. Our work spans energy efficiency, climate policy, decarbonization strategies, and sustainable infrastructure. This internship offers hands-on exposure to policy research and consultin",
-  "paid": "yes",
-  "id": "499b05233b66",
-  "first_seen": "2026-11-14T03:52:23.848022+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
- "39091b4dbd3f": {
-  "source": "Internshala",
-  "title": "Full Stack Development",
-  "company": "Zenith Actively hiring",
-  "url": "https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-zenith1794636099",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "₹ 1,000 - 5,000 /month",
-  "posted": "",
-  "text": "Full Stack Development Zenith Actively hiring Work from home ₹ 1,000 - 5,000 /month 6 Months As a Full Stack Development Intern at Zenith, you’ll work with experienced developers to build MySQL HTML JavaScript Python Linux MongoDB AngularJS +2 more Textiles Node.js Development IT Full Stack Development Information Technology Javascript Development Web Development 3 days ago",
-  "paid": "yes",
-  "id": "39091b4dbd3f",
-  "first_seen": "2026-11-14T12:38:28.202102+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
- "701942e81db6": {
-  "source": "Internshala",
-  "title": "Web Development",
-  "company": "Kidsneuron Actively hiring",
-  "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-kidsneuron1794634100",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "₹ 12,000 - 19,000 /month",
-  "posted": "",
-  "text": "Web Development Kidsneuron Actively hiring Work from home ₹ 12,000 - 19,000 /month 3 Months Are you a talented Web Development intern with a passion for creating innovative and user-frie PHP MySQL HTML CSS JavaScript jQuery WordPress +3 more Information Technology Wordpress Development Engineering Node.js Development Computer Science Web Development PHP Development 3 days ago",
-  "paid": "yes",
-  "id": "701942e81db6",
-  "first_seen": "2026-11-14T12:38:28.202102+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
  },
  "0e521f919c00": {
   "source": "Internshala",
@@ -1573,21 +1468,6 @@
   "id": "a38bd86af7d3",
   "first_seen": "2026-11-14T12:38:28.202102+00:00",
   "last_seen": "2026-11-19T23:59:22.434393+00:00"
- },
- "55a770b2c8dc": {
-  "source": "jobspy/indeed",
-  "title": "Graduate Engineer Apprentice Trainee (Mechanical)",
-  "company": "CRUTZ LEELA ENTERPRISES",
-  "url": "https://in.indeed.com/viewjob?jk=2f8103a3e2165bf9",
-  "location": "MH, India",
-  "remote": null,
-  "pay": "18000.0-20000.0 INR/monthly",
-  "posted": "2026-11-14T00:00:00+00:00",
-  "text": "**Position:** Graduate Engineer Apprentice **Educational Qualification** * Diploma in Mechanical Engineering or BE in Mechanical Engineering. * 2026 pass-out candidates preferred. **Role & Responsibilities** * Undergo training in the company's technical products and solutions. * Learn about cutting tools, machining processes, and industrial applications. * Develop product knowledge and understand technical processes. **Candidate Requirements** * Diploma / BE in Mechanical Engineering. * 2026 pass-out. * Good communication and interpersonal skills. Pay: ₹18,000.00 - ₹20,000.00 per month Work Lo",
-  "paid": "yes",
-  "id": "55a770b2c8dc",
-  "first_seen": "2026-11-14T12:38:28.202102+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
  },
  "5df82ea2644a": {
   "source": "jobspy/indeed",
@@ -1859,51 +1739,6 @@
   "first_seen": "2026-11-16T14:10:03.143120+00:00",
   "last_seen": "2026-11-18T23:40:08.698097+00:00"
  },
- "7a2905a2e02f": {
-  "source": "Internshala",
-  "title": "Python Development",
-  "company": "EvoNexis Actively hiring",
-  "url": "https://internshala.com/internship/detail/work-from-home-python-development-internship-at-evonexis1794809793",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "₹ 12,000 - 24,000 /month",
-  "posted": "",
-  "text": "Python Development EvoNexis Actively hiring Work from home ₹ 12,000 - 24,000 /month 3 Months Are you a talented Python development intern with a passion for cutting-edge technology? EvoNe HTML CSS Python Django Machine Learning REST API Flask Backend Development Engineering Web Development Machine Learning Python/Django Computer Science Software Development 1 day ago",
-  "paid": "yes",
-  "id": "7a2905a2e02f",
-  "first_seen": "2026-11-16T14:10:03.143120+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
- "db2714f6eed4": {
-  "source": "Internshala",
-  "title": "Cyber Security",
-  "company": "Qubixo Actively hiring",
-  "url": "https://internshala.com/internship/detail/work-from-home-cyber-security-internship-at-qubixo1794806993",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "₹ 12,000 - 24,000 /month",
-  "posted": "",
-  "text": "Cyber Security Qubixo Actively hiring Work from home ₹ 12,000 - 24,000 /month 3 Months As a cybersecurity intern at Qubixo, you will have the opportunity to work on cutting-edge pro Python Computer Networking Linux Ethical Hacking VAPT Web Application Security Information Technology Engineering IT Cyber Security Computer Science 1 day ago",
-  "paid": "yes",
-  "id": "db2714f6eed4",
-  "first_seen": "2026-11-16T14:10:03.143120+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
- "cb770790bb4e": {
-  "source": "Internshala",
-  "title": "Data Analytics",
-  "company": "EvoNexis Actively hiring",
-  "url": "https://internshala.com/internship/detail/work-from-home-data-analytics-internship-at-evonexis1794809767",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "₹ 17,000 - 29,000 /month",
-  "posted": "",
-  "text": "Data Analytics EvoNexis Actively hiring Work from home ₹ 17,000 - 29,000 /month 3 Months As a data analytics intern at EvoNexis, you will have the opportunity to work on exciting proj Python SQL Data Analytics MS-Excel Data Science Power BI Tableau Data Science Analytics 1 day ago",
-  "paid": "yes",
-  "id": "cb770790bb4e",
-  "first_seen": "2026-11-16T14:10:03.143120+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
  "244cb5ed7ff9": {
   "source": "jobspy/indeed",
   "title": "AI Automation Intern (Vadodara)",
@@ -2144,36 +1979,6 @@
   "first_seen": "2026-11-16T14:10:03.143120+00:00",
   "last_seen": "2026-11-21T04:36:35.272038+00:00"
  },
- "fdc04dd31a1e": {
-  "source": "Telegram/fresheroffcampus",
-  "title": "💼",
-  "company": "",
-  "url": "https://www.fresheroffcampus.com/sap-off-campus-hiring-fresher/",
-  "location": "",
-  "remote": null,
-  "pay": "",
-  "posted": "2026-11-16T13:01:43+00:00",
-  "text": "💼 SAP Off Campus 2026 Hiring Freshers – Sales Development Associate-(AI Expertise) 📍 Location: Bangalore 🎓 Qualification: Bachelor's / Master's Degree 💼 Experience: Fresher / Experienced 💰 CTC: Expected ₹7 – ₹12 LPA 🔗 Apply Now: https://www.fresheroffcampus.com/sap-off-campus-hiring-fresher/ 📲 Stay Updated: 👉 WhatsApp Channel : https://www.whatsapp.com/channel/0029Va98A52ISTkImuigwW3B 👉 Telegram Channel : https://t.me/fresheroffcampus",
-  "paid": "yes",
-  "id": "fdc04dd31a1e",
-  "first_seen": "2026-11-17T01:14:40.526534+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
- "ad5305cfc679": {
-  "source": "Telegram/fresheroffcampus",
-  "title": "👨‍💻",
-  "company": "",
-  "url": "https://www.fresheroffcampus.com/accenture-off-campus-2/",
-  "location": "",
-  "remote": null,
-  "pay": "",
-  "posted": "2026-11-16T17:03:36+00:00",
-  "text": "👨‍💻 Accenture Off Campus 2026 Hiring Freshers – AI/ML Computational Science Associate 📍 Location: Bangalore 🎓 Qualification: B.E / B.Tech 💼 Experience: 0 - 1 Year (Freshers Eligible) 💰 CTC: 4 - 9 LPA (Expected) 🔗 Apply Now: https://www.fresheroffcampus.com/accenture-off-campus-2/ 📲 Stay Updated: 👉 WhatsApp Channel : https://www.whatsapp.com/channel/0029Va98A52ISTkImuigwW3B 👉 Telegram Channel : https://t.me/fresheroffcampus",
-  "paid": "yes",
-  "id": "ad5305cfc679",
-  "first_seen": "2026-11-17T01:14:40.526534+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
  "dcf7c09ca717": {
   "source": "Internshala",
   "title": "Cyber Security",
@@ -2218,21 +2023,6 @@
   "id": "1ec88fde7c46",
   "first_seen": "2026-11-17T01:14:40.526534+00:00",
   "last_seen": "2026-12-02T09:39:22.626160+00:00"
- },
- "406cbc38c9a1": {
-  "source": "Internshala",
-  "title": "Data Analytics Associate",
-  "company": "AKS Tech Actively hiring",
-  "url": "https://internshala.com/job/detail/fresher-remote-data-analytics-associate-job-at-aks-tech1793861534",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "",
-  "posted": "",
-  "text": "Data Analytics Associate AKS Tech Actively hiring Work from home ₹ 7,25,000 - 8,00,000 ₹ 7,25,000 - 8,00,000 /year No experience required As a Data Analytics expert, you will be at the forefront of analyzing and interpreting data to Python SQL Data Analytics MS-Excel Data Interpretation Power BI Tableau +3 more 1 week ago Fresher Job",
-  "paid": "yes",
-  "id": "406cbc38c9a1",
-  "first_seen": "2026-11-17T01:14:40.526534+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
  },
  "b7983cf99c41": {
   "source": "Internshala",
@@ -2293,36 +2083,6 @@
   "id": "d089b1ae1a56",
   "first_seen": "2026-11-17T01:14:40.526534+00:00",
   "last_seen": "2026-12-02T09:39:22.626160+00:00"
- },
- "83b819787f80": {
-  "source": "Internshala",
-  "title": "Student Marketing",
-  "company": "Thinkedges Private Limited Actively hiring",
-  "url": "https://internshala.com/internship/detail/work-from-home-part-time-student-marketing-internship-at-thinkedges-private-limited1794818134",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "₹ 4,000 - 16,000 /month",
-  "posted": "",
-  "text": "Student Marketing Thinkedges Private Limited Actively hiring Work from home ₹ 4,000 - 16,000 /month 1 Month As a Student Marketing Intern at Thinkedges Private Limited, you’ll support practical marketin Leadership Lead Generation English Proficiency (Spoken) Hindi Proficiency (Spoken) Software Development Education Strategy Computer Science Engineering MBA Information Technology 1 day ago Job offer upto ₹ 3LPA post internship Part time",
-  "paid": "yes",
-  "id": "83b819787f80",
-  "first_seen": "2026-11-17T01:14:40.526534+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
- "b5a5eed71486": {
-  "source": "jobspy/indeed",
-  "title": "Data annotation intern",
-  "company": "Modaka Technologies",
-  "url": "https://in.indeed.com/viewjob?jk=3d1ec9b41a54cbfa",
-  "location": "KA, India",
-  "remote": null,
-  "pay": "18000.0-22000.0 INR/monthly",
-  "posted": "2026-11-16T00:00:00+00:00",
-  "text": "**Responsibilities:** * Annotate and label images for AI/ML model training. * Identify and mark objects, boundaries, and specific features in images. * Ensure accuracy and consistency in annotated datasets. * Review and correct annotations based on feedback. * Organize and maintain image datasets. **Requirements:** * Good attention to detail and patience. * Basic computer skills. * Willingness to learn image annotation tools. * Knowledge of AI/ML or computer vision is an added advantage. **About Camweara:** Camweara is changing the way we shop using AI-powered Virtual Try-On and sizing technol",
-  "paid": "yes",
-  "id": "b5a5eed71486",
-  "first_seen": "2026-11-17T01:14:40.526534+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
  },
  "9383de457052": {
   "source": "jobspy/indeed",
@@ -2459,21 +2219,6 @@
   "first_seen": "2026-11-17T01:14:40.526534+00:00",
   "last_seen": "2026-11-22T13:43:02.752704+00:00"
  },
- "59f9d7cb3c3b": {
-  "source": "jobspy/indeed",
-  "title": "Software Engineer (AI & CLOUD)",
-  "company": "Multibhasi Solutions Private Limited",
-  "url": "https://in.indeed.com/viewjob?jk=6dab548ac0e90881",
-  "location": "RJ, India",
-  "remote": null,
-  "pay": "45000.0-50000.0 INR/monthly",
-  "posted": "2026-11-16T00:00:00+00:00",
-  "text": "**We're Hiring: Software Engineer (AI & Cloud)** Multibhashi is looking for a motivated **Software Engineer** for one of our hospital clients. Entry-level candidates with relevant technical knowledge and skills are also welcome to apply! **Key Skills & Requirements:** * Good knowledge of AI tools, especially ChatGPT and related technologies. * Hands-on understanding of Cloud Code and cloud-based technologies. * Knowledge of software development and implementation. * Ability to manage and support Hospital Management Software (HMS). * Understanding of AI integration, automation, and technical tr",
-  "paid": "yes",
-  "id": "59f9d7cb3c3b",
-  "first_seen": "2026-11-17T01:14:40.526534+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
  "ca1e48db4dad": {
   "source": "jobspy/indeed",
   "title": "Embedded Engineer",
@@ -2518,51 +2263,6 @@
   "id": "7d0110243005",
   "first_seen": "2026-11-17T01:14:40.526534+00:00",
   "last_seen": "2026-11-22T22:55:07.160902+00:00"
- },
- "94ea22b8ab16": {
-  "source": "Telegram/fresheroffcampus",
-  "title": "🚀",
-  "company": "",
-  "url": "https://www.fresheroffcampus.com/razorpay-off-campus-hiring-fresher/",
-  "location": "",
-  "remote": null,
-  "pay": "",
-  "posted": "2026-11-17T01:40:00+00:00",
-  "text": "🚀 Razorpay Off Campus Hiring Freshers - Data Analyst, Business Finance 📍 Location: Bangalore 🎓 Qualification: Bachelor's / Master's degree 💼 Experience: Fresher - 2 Years 💰 Salary: ₹4– 12LPA (Expected) 🔗 Apply Now : https://www.fresheroffcampus.com/razorpay-off-campus-hiring-fresher / 📲 Stay Updated: 👉 WhatsApp Channel: https://www.whatsapp.com/channel/0029Va98A52ISTkImuigwW3B 👉 Telegram Channel: https://t.me/fresheroffcampus 🚀 Share with friends!",
-  "paid": "yes",
-  "id": "94ea22b8ab16",
-  "first_seen": "2026-11-17T15:03:17.858705+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
- "742ba6ade266": {
-  "source": "Telegram/fresheroffcampus",
-  "title": "🚀",
-  "company": "",
-  "url": "https://www.fresheroffcampus.com/vestas-off-campus/",
-  "location": "",
-  "remote": null,
-  "pay": "",
-  "posted": "2026-11-17T03:30:01+00:00",
-  "text": "🚀 Vestas Off Campus Hiring Freshers 2026 - Graduate Engineer Trainee (GET) 📍 Location: Chennai 🎓 Qualification: B.E / B.Tech 💼 Experience: Freshers - 2 Years 💰 Salary: ₹4–7 LPA 🔗 Apply Now : https://www.fresheroffcampus.com/vestas-off-campus/ 📲 Stay Updated: 👉 WhatsApp Channel : https://www.whatsapp.com/channel/0029Va98A52ISTkImuigwW3B 👉 Telegram Channel : https://t.me/fresheroffcampus 🚀 Don’t miss this! Share with your friends too!",
-  "paid": "yes",
-  "id": "742ba6ade266",
-  "first_seen": "2026-11-17T15:03:17.858705+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
- "1f453a79b828": {
-  "source": "Telegram/freshershunt",
-  "title": "🚨",
-  "company": "",
-  "url": "https://freshershunt.in/salesforce-off-campus-drive-2027/",
-  "location": "",
-  "remote": null,
-  "pay": "",
-  "posted": "2026-11-17T01:32:06+00:00",
-  "text": "🚨 𝗦𝗔𝗟𝗘𝗦𝗙𝗢𝗥𝗖𝗘 — 𝗦𝘆𝘀𝘁𝗲𝗺𝘀 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴 𝗔𝘀𝘀𝗼𝗰𝗶𝗮𝘁𝗲! 🎯 🏢 Company: Salesforce 💼 Role: Systems Engineering Associate 📍 Location: Hyderabad 💰 Salary: Not disclosed (reported ₹10–24.5 LPA) 🎓 Eligibility: Bachelor's/Master's 2024 or later 💼 Experience: Freshers (0 years) ⚠️ Note: Applications close 18 Nov 2026, 11:59 PM IST 🔗 https://freshershunt.in/salesforce-off-campus-drive-2027/ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ 📺 𝐇𝐨𝐰 𝐭𝐨 𝐀𝐩𝐩𝐥𝐲: https://youtu.be/Q4afjdBqZio 💬 𝐉𝐨𝐢𝐧 𝐎𝐮𝐫 𝐖𝗵𝗮𝘁𝘀𝗔𝗽𝗽: https://freshershunt.in/WhatsApp 📢 𝐉𝐨𝐢𝐧 𝐓𝐞𝗹𝐞𝐠𝐫𝐚𝐦: https://telegram.me/freshershunt",
-  "paid": "yes",
-  "id": "1f453a79b828",
-  "first_seen": "2026-11-17T15:03:17.858705+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
  },
  "8339530e3e33": {
   "source": "Telegram/freshershunt",
@@ -2609,21 +2309,6 @@
   "first_seen": "2026-11-17T15:03:17.858705+00:00",
   "last_seen": "2026-11-19T04:51:09.204345+00:00"
  },
- "d0c3b1defce9": {
-  "source": "Internshala",
-  "title": "Graphic Design",
-  "company": "Reducate.ai Actively hiring",
-  "url": "https://internshala.com/internship/detail/work-from-home-graphic-design-internship-at-reducateai1794905201",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "₹ 2,000 /month",
-  "posted": "",
-  "text": "Graphic Design Reducate.ai Actively hiring Work from home ₹ 2,000 /month 6 Months As a Graphic Design Intern at Reducate.ai, you’ll support the creation of clear, polished visu Adobe Photoshop CorelDRAW Adobe Illustrator Video Editing Adobe Premiere Pro Today",
-  "paid": "yes",
-  "id": "d0c3b1defce9",
-  "first_seen": "2026-11-17T15:03:17.858705+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
  "0c1633f0303b": {
   "source": "Internshala",
   "title": "SQL Developer",
@@ -2638,21 +2323,6 @@
   "id": "0c1633f0303b",
   "first_seen": "2026-11-17T15:03:17.858705+00:00",
   "last_seen": "2026-11-19T04:51:09.204345+00:00"
- },
- "3cb4c54e06f8": {
-  "source": "Internshala",
-  "title": "Course Developer(Business Analysis)",
-  "company": "SelfCode Academy Actively hiring",
-  "url": "https://internshala.com/internship/detail/work-from-home-part-time-course-developerbusiness-analysis-internship-at-selfcode-academy1794906542",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "₹ 10,000 - 20,000 lump sum",
-  "posted": "",
-  "text": "Course Developer(Business Analysis) SelfCode Academy Actively hiring Work from home ₹ 10,000 - 20,000 lump sum 3 Months As a Course Developer (Business Analysis) Intern at SelfCode Academy, you’ll help shape clear, Teaching Business Analysis English Proficiency (Spoken) Effective Communication Today Part time",
-  "paid": "yes",
-  "id": "3cb4c54e06f8",
-  "first_seen": "2026-11-17T15:03:17.858705+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
  },
  "3aa848537220": {
   "source": "Internshala",
@@ -2773,21 +2443,6 @@
   "id": "6ebf17058a5d",
   "first_seen": "2026-11-17T15:03:17.858705+00:00",
   "last_seen": "2026-11-19T04:51:09.204345+00:00"
- },
- "6678f203ed7a": {
-  "source": "Unstop",
-  "title": "Business Development Internship",
-  "company": "SkillForever",
-  "url": "https://unstop.com/internships/business-development-internship-skillforever-1814110",
-  "location": "",
-  "remote": null,
-  "pay": "",
-  "posted": "",
-  "text": "About the Company SkillForever operates in the Information Technology industry and is seeking a Business Development Intern to support its growth initiatives. This remote internship offers a monthly stipend of ₹5,000, based on performance, for a three-month term. Responsibilities Research prospective customers, markets, and partnership opportunities. Support lead generation, outreach, and follow-up activities across relevant channels. Help maintain prospect records and track business development activity. Coordinate with the team to prepare meeting notes, proposals, and progress updates. Requi",
-  "paid": "yes",
-  "id": "6678f203ed7a",
-  "first_seen": "2026-11-17T15:03:17.858705+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
  },
  "b7955f4da1bc": {
   "source": "jobspy/indeed",
@@ -2954,36 +2609,6 @@
   "first_seen": "2026-11-17T15:03:17.858705+00:00",
   "last_seen": "2026-11-23T16:43:27.707812+00:00"
  },
- "4958797c1cf0": {
-  "source": "jobspy/indeed",
-  "title": "SEO Intern",
-  "company": "Film by Him",
-  "url": "https://in.indeed.com/viewjob?jk=e263a07b799c8b46",
-  "location": "Remote, India",
-  "remote": true,
-  "pay": "5000.0-6000.0 INR/monthly",
-  "posted": "2026-11-17T00:00:00+00:00",
-  "text": "**We’re Hiring: Digital Marketing Intern | Film By Him** **Monthly stipend: ₹5,000–₹6,000** **Primary focus: Off-page SEO and backlink building** Film By Him is a creative production and post-production studio based in Noida, Delhi NCR, specializing in video editing, CGI, VFX, 3D animation, and AI filmmaking. We’re looking for a Digital Marketing Intern with strong practical skills in off-page SEO to help grow our online presence. **Key responsibilities** * Research relevant websites and build quality backlinks through profile creation, guest posting, business listings, and other suitable oppo",
-  "paid": "yes",
-  "id": "4958797c1cf0",
-  "first_seen": "2026-11-17T15:03:17.858705+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
- "7f6bcfef3784": {
-  "source": "jobspy/naukri",
-  "title": "Market Research Intern",
-  "company": "EF Polymer",
-  "url": "https://www.naukri.com/job-listings-market-research-intern-ef-polymer-udaipur-0-to-1-years-171126023156",
-  "location": "Udaipur, India",
-  "remote": null,
-  "pay": "15000.0-15000.0 INR/monthly",
-  "posted": "",
-  "text": "",
-  "paid": "yes",
-  "id": "7f6bcfef3784",
-  "first_seen": "2026-11-17T15:03:17.858705+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
  "eb31f1e7fdee": {
   "source": "jobspy/naukri",
   "title": "Civil Engineering Intern",
@@ -3119,21 +2744,6 @@
   "first_seen": "2026-11-17T15:03:17.858705+00:00",
   "last_seen": "2026-11-19T14:50:21.850499+00:00"
  },
- "493c171c4281": {
-  "source": "Arbeitnow",
-  "title": "Vice President of Marketing (Global)",
-  "company": "Axelera AI",
-  "url": "https://www.arbeitnow.co.uk/jobs/companies/axelera-ai/remote-vice-president-of-marketing-global-253913",
-  "location": "UK (remote)",
-  "remote": false,
-  "pay": "",
-  "posted": "2026-11-17T18:40:13+00:00",
-  "text": "About Us Axelera AI builds the most power-efficient AI inference hardware and software in the market, from the edge to the data center. Founded in 2021 and headquartered at High Tech Campus Eindhoven, we design AI processors on our Digital In-Memory Computing architecture, including the Metis platform and the Europa AIPU for multi-user generative AI and computer vision. We have grown from the founding employees to employees across 20 countries, and over 750 customers. In February 2026 we raised more than $250 million, the largest investment ever in an EU-based AI semiconductor company, bringin",
-  "paid": "yes",
-  "id": "493c171c4281",
-  "first_seen": "2026-11-18T00:08:19.219096+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
  "4faf8ecffdc8": {
   "source": "Telegram/internshipupdatesfreshers",
   "title": "🌐",
@@ -3147,52 +2757,7 @@
   "paid": "yes",
   "id": "4faf8ecffdc8",
   "first_seen": "2026-11-18T00:08:19.219096+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
- },
- "6c564d32cc84": {
-  "source": "Internshala",
-  "title": "Content and Social Media Marketing",
-  "company": "AltSlash Studio Actively hiring",
-  "url": "https://internshala.com/internship/detail/work-from-home-content-and-social-media-marketing-internship-at-altslash-studio1794953050",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "₹ 3,500 - 4,500 /month",
-  "posted": "",
-  "text": "Content and Social Media Marketing AltSlash Studio Actively hiring Work from home ₹ 3,500 - 4,500 /month 5 Months As a Content and Social Media Marketing Intern at AltSlash Studio, you’ll help turn ideas into Video Editing Poster Design Canva Capcut AI Video Generation Just now Be an early applicant Part time",
-  "paid": "yes",
-  "id": "6c564d32cc84",
-  "first_seen": "2026-11-18T00:08:19.219096+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
- "f83dae6c5985": {
-  "source": "Internshala",
-  "title": "Bioinformatics",
-  "company": "Xenoi Biotech Actively hiring",
-  "url": "https://internshala.com/internship/detail/work-from-home-part-time-bioinformatics-internship-at-xenoi-biotech1794570900",
-  "location": "Work from home",
-  "remote": true,
-  "pay": "₹ 1,000 - 1,500 /month",
-  "posted": "",
-  "text": "Bioinformatics Xenoi Biotech Actively hiring Work from home ₹ 1,000 - 1,500 /month 1 Month As a Bioinformatics Intern at Xenoi Biotech, you’ll support biological research by organizing Biology 4 days ago Part time",
-  "paid": "yes",
-  "id": "f83dae6c5985",
-  "first_seen": "2026-11-18T00:08:19.219096+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
- },
- "457c91ab422a": {
-  "source": "jobspy/indeed",
-  "title": "Web Development Intern",
-  "company": "Cornixe",
-  "url": "https://in.indeed.com/viewjob?jk=eeae48f1da0378db",
-  "location": "Remote, India",
-  "remote": true,
-  "pay": "5000.0-15000.0 INR/monthly",
-  "posted": "2026-11-17T00:00:00+00:00",
-  "text": "**Job Title: Web Developer Intern** **Job Description:** We are looking for enthusiastic and motivated candidates for the position of Web Developer Intern. The candidate will work on developing, designing, and maintaining responsive websites and web applications. **Responsibilities:** * Develop responsive and user-friendly websites. * Write clean code using HTML, CSS, and JavaScript. * Work on website design and frontend development. * Identify and fix bugs and technical issues. * Collaborate with the development team. * Assist with website testing and maintenance. **Required Skills:** * Basic",
-  "paid": "yes",
-  "id": "457c91ab422a",
-  "first_seen": "2026-11-18T00:08:19.219096+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "01ff8103e0dd": {
   "source": "jobspy/indeed",
@@ -3253,21 +2818,6 @@
   "id": "ad8a06b5f2d1",
   "first_seen": "2026-11-18T00:08:19.219096+00:00",
   "last_seen": "2026-11-23T16:43:27.707812+00:00"
- },
- "adc728c9a939": {
-  "source": "jobspy/naukri",
-  "title": "Hiring Fresher/ Mechanical Engineer (Night Shift) | USA-based MNC",
-  "company": "Benzeen",
-  "url": "https://www.naukri.com/job-listings-hiring-fresher-mechanical-engineer-night-shift-usa-based-mnc-benzeen-sonipat-0-to-2-years-181126000771",
-  "location": "Sonipat, India",
-  "remote": null,
-  "pay": "200000.0-350000.0 INR/yearly",
-  "posted": "2026-11-17T00:00:00+00:00",
-  "text": "",
-  "paid": "yes",
-  "id": "adc728c9a939",
-  "first_seen": "2026-11-18T00:08:19.219096+00:00",
-  "last_seen": "2026-11-18T00:08:19.219096+00:00"
  },
  "165cf66f0be8": {
   "source": "jobspy/indeed",
@@ -9042,7 +8592,7 @@
   "paid": "yes",
   "id": "62e30bcb929d",
   "first_seen": "2026-11-25T16:21:42.890202+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "dd6aebbd6727": {
   "source": "Internshala",
@@ -13163,11 +12713,11 @@
   "remote": true,
   "pay": "₹ 7,000 - 8,000 /month",
   "posted": "",
-  "text": "Machine Learning Emoolar Technology Private Limited Actively hiring Work from home ₹ 7,000 - 8,000 /month 3 Months As a Machine Learning Intern at Emoolar Technology Private Limited, you’ll work with the team Python Machine Learning Data Science Natural Language Processing (NLP) Deep Learning Natural Language Processing (NLP) Machine Learning Artificial Intelligence (AI) Education Data Science 2 weeks ago Part time",
+  "text": "Machine Learning Emoolar Technology Private Limited Actively hiring Work from home ₹ 7,000 - 8,000 /month 3 Months As a Machine Learning Intern at Emoolar Technology Private Limited, you’ll work with the team Python Machine Learning Data Science Natural Language Processing (NLP) Deep Learning Data Science Machine Learning Education Natural Language Processing (NLP) Artificial Intelligence (AI) 2 weeks ago Part time",
   "paid": "yes",
   "id": "b2bdd3f756f0",
   "first_seen": "2026-12-01T08:00:44.188364+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "9bd876943f68": {
   "source": "Internshala",
@@ -15128,11 +14678,11 @@
   "remote": true,
   "pay": "₹ 5,000 - 15,000 /month",
   "posted": "",
-  "text": "Web Development Nexaora Actively hiring Work from home ₹ 5,000 - 15,000 /month 1 Month Are you a talented and driven Web Development intern looking to gain hands-on experience in a PHP MySQL HTML CSS JavaScript jQuery WordPress +3 more Web Development Engineering Node.js Development Information Technology Javascript Development Full Stack Development PHP Development 2 weeks ago Job offer upto ₹ 7LPA post internship",
+  "text": "Web Development Nexaora Actively hiring Work from home ₹ 5,000 - 15,000 /month 1 Month Are you a talented and driven Web Development intern looking to gain hands-on experience in a PHP MySQL HTML CSS JavaScript jQuery WordPress +3 more Engineering Web Development Node.js Development Wordpress Development Computer Science Education Full Stack Development 2 weeks ago Job offer upto ₹ 7LPA post internship",
   "paid": "yes",
   "id": "0b8bedb1da01",
   "first_seen": "2026-12-04T09:21:42.737183+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "7c7b1761dd45": {
   "source": "Internshala",
@@ -17948,11 +17498,11 @@
   "remote": true,
   "pay": "₹ 5,000 - 12,000 /month",
   "posted": "",
-  "text": "Python Developer Maxgen Technologies Private Limited Actively hiring Work from home ₹ 5,000 - 12,000 /month 6 Months As a Python developer intern at Maxgen Technologies Private Limited, you’ll contribute to web Python Django Web development Software Development Backend Development Engineering Artificial Intelligence (AI) Python/Django Artificial Intelligence (AI) Computer Science 1 week ago Part time",
+  "text": "Python Developer Maxgen Technologies Private Limited Actively hiring Work from home ₹ 5,000 - 12,000 /month 6 Months As a Python developer intern at Maxgen Technologies Private Limited, you’ll contribute to web Python Django Web development Machine Learning Artificial Intelligence (AI) IT IT Data Science Backend Development Software Development 1 week ago Part time",
   "paid": "yes",
   "id": "7ef2cd45c3e4",
   "first_seen": "2026-12-08T05:51:59.314237+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "f40253f9ebe6": {
   "source": "Internshala",
@@ -18008,11 +17558,11 @@
   "remote": true,
   "pay": "₹ 7,000 - 8,000 /month",
   "posted": "",
-  "text": "Data Science Emoolar Technology Private Limited Actively hiring Work from home ₹ 7,000 - 8,000 /month 3 Months As a Data Science Intern at Emoolar Technology Private Limited, you’ll work with the team to e Python SQL Machine Learning Data Science Natural Language Processing (NLP) Deep Learning Machine Learning Data Science Natural Language Processing (NLP) Education 1 week ago Part time",
+  "text": "Data Science Emoolar Technology Private Limited Actively hiring Work from home ₹ 7,000 - 8,000 /month 3 Months As a Data Science Intern at Emoolar Technology Private Limited, you’ll work with the team to e Python SQL Machine Learning Data Science Natural Language Processing (NLP) Deep Learning Education Machine Learning Data Science Natural Language Processing (NLP) 1 week ago Part time",
   "paid": "yes",
   "id": "1a5ad1d19efb",
   "first_seen": "2026-12-08T05:51:59.314237+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "01d2cc59f46e": {
   "source": "Internshala",
@@ -18998,11 +18548,11 @@
   "remote": true,
   "pay": "₹ 19,000 - 20,000 /month",
   "posted": "",
-  "text": "Strategy Backtesting ALPHANUMERIQ - FZCO Actively hiring Work from home ₹ 19,000 - 20,000 /month 3 Months We are an early-stage trading startup looking for a sharp, self-driven intern to own and run o Python Script Writing Statistics JSON Data Analysis APIs Data Cleaning +2 more Information Technology Python/Django Software Development Web Development Backend Development Computer Science Engineering 1 week ago",
+  "text": "Strategy Backtesting ALPHANUMERIQ - FZCO Actively hiring Work from home ₹ 19,000 - 20,000 /month 3 Months We are an early-stage trading startup looking for a sharp, self-driven intern to own and run o Python Script Writing Statistics JSON Data Analysis APIs Data Cleaning +2 more Web Development Engineering Computer Science Software Development Python/Django Backend Development Information Technology 1 week ago",
   "paid": "yes",
   "id": "95526fbbf06c",
   "first_seen": "2026-12-09T19:34:38.038719+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "f5edc0b63a87": {
   "source": "Internshala",
@@ -19073,11 +18623,11 @@
   "remote": true,
   "pay": "₹ 10,000 - 15,000 /month",
   "posted": "",
-  "text": "Odia Language Project Atharv Consulting Actively hiring Work from home ₹ 10,000 - 15,000 /month 1 Month One-month internship. Immediate joiners are preferred. Training is provided, and freshers from Odia Proficiency(Written) Odia Proficiency(Spoken) Artificial intelligence Data Annotation MBA Transcription Data Annotation and Labelling Operations Media Humanities Translation 1 week ago Be an early applicant",
+  "text": "Odia Language Project Atharv Consulting Actively hiring Work from home ₹ 10,000 - 15,000 /month 1 Month One-month internship. Immediate joiners are preferred. Training is provided, and freshers from Odia Proficiency(Written) Odia Proficiency(Spoken) Artificial intelligence Data Annotation Humanities Data Annotation and Labelling Transcription Media Operations Translation MBA 1 week ago Be an early applicant",
   "paid": "yes",
   "id": "520dd6f5fa35",
   "first_seen": "2026-12-09T19:34:38.038719+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "56372c9af854": {
   "source": "jobspy/indeed",
@@ -19568,11 +19118,11 @@
   "remote": true,
   "pay": "₹ 5,000 - 5,001 /month",
   "posted": "",
-  "text": "Unity Developer QuadB Tech Actively hiring Work from home ₹ 5,000 - 5,001 /month 6 Months About the work from home job/internship 1. Assist in the design, development, and deploym C# Git English Proficiency (Written) Debugging Game Development IT Engineering Information Technology Software Development IT Computer Science 7 days ago Part time",
+  "text": "Unity Developer QuadB Tech Actively hiring Work from home ₹ 5,000 - 5,001 /month 6 Months About the work from home job/internship 1. Assist in the design, development, and deploym C# Git English Proficiency (Written) Debugging Game Development Computer Science IT IT Engineering Software Development Information Technology 7 days ago Part time",
   "paid": "yes",
   "id": "b3216699bd48",
   "first_seen": "2026-12-10T11:52:33.306601+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "a68f58e503d1": {
   "source": "Internshala",
@@ -19613,11 +19163,11 @@
   "remote": true,
   "pay": "₹ 10,000 - 21,000 /month",
   "posted": "",
-  "text": "Java Development Evolvra Actively hiring Work from home ₹ 10,000 - 21,000 /month 3 Months As a Java Development Intern at Evolvra, you’ll contribute to application development while bu Java MySQL JSP J2EE Hibernate ORM(Java) Spring MVC Information Technology Software Development Web Development Java Computer Science Backend Development Engineering 7 days ago",
+  "text": "Java Development Evolvra Actively hiring Work from home ₹ 10,000 - 21,000 /month 3 Months As a Java Development Intern at Evolvra, you’ll contribute to application development while bu Java MySQL JSP J2EE Hibernate ORM(Java) Spring MVC Information Technology Engineering Java Software Development Education Web Development Backend Development 7 days ago",
   "paid": "yes",
   "id": "31741544ea57",
   "first_seen": "2026-12-10T11:52:33.306601+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "c9c95b74aa04": {
   "source": "Internshala",
@@ -19628,11 +19178,11 @@
   "remote": true,
   "pay": "₹ 12,000 - 25,000 /month",
   "posted": "",
-  "text": "Python Development Evolvra Actively hiring Work from home ₹ 12,000 - 25,000 /month 3 Months As a Python Development intern at Evolvra, you will have the opportunity to work alongside our HTML CSS Python Django Machine Learning REST API Python/Django Backend Development Information Technology Web Development Software Development Education Engineering 7 days ago",
+  "text": "Python Development Evolvra Actively hiring Work from home ₹ 12,000 - 25,000 /month 3 Months As a Python Development intern at Evolvra, you will have the opportunity to work alongside our HTML CSS Python Django Machine Learning REST API Machine Learning Education Software Development Information Technology Computer Science Backend Development Python/Django 7 days ago",
   "paid": "yes",
   "id": "c9c95b74aa04",
   "first_seen": "2026-12-10T11:52:33.306601+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "04c4dccbe673": {
   "source": "Internshala",
@@ -19688,11 +19238,11 @@
   "remote": true,
   "pay": "₹ 12,000 - 25,000 /month",
   "posted": "",
-  "text": "Machine Learning Evolvra Actively hiring Work from home ₹ 12,000 - 25,000 /month 3 Months Selected intern’s day-to-day responsibilities include: 1. Work closely with our data scienc Python Data Analytics Machine Learning Data Science Natural Language Processing (NLP) Deep Learning Artificial intelligence Data Science Machine Learning Artificial Intelligence (AI) Education 7 days ago",
+  "text": "Machine Learning Evolvra Actively hiring Work from home ₹ 12,000 - 25,000 /month 3 Months Selected intern’s day-to-day responsibilities include: 1. Work closely with our data scienc Python Data Analytics Machine Learning Data Science Natural Language Processing (NLP) Deep Learning Artificial intelligence Education Artificial Intelligence (AI) Data Science Machine Learning 7 days ago",
   "paid": "yes",
   "id": "1f893e49063b",
   "first_seen": "2026-12-10T11:52:33.306601+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "d9caef521a20": {
   "source": "Internshala",
@@ -20048,11 +19598,11 @@
   "remote": true,
   "pay": "₹ 4,999 - 5,000 /month",
   "posted": "",
-  "text": "Flutter Development Meru Technosoft Private Limited Actively hiring Work from home ₹ 4,999 - 5,000 /month 6 Months As a Mobile App Development intern, you will have the opportunity to work on cutting-edge proj React Flutter REST API React Native Dart iOS Android +1 more Software Development Information Technology Computer Science Engineering Flutter Development Android App Development Mobile App Development 7 days ago",
+  "text": "Flutter Development Meru Technosoft Private Limited Actively hiring Work from home ₹ 4,999 - 5,000 /month 6 Months As a Mobile App Development intern, you will have the opportunity to work on cutting-edge proj React Flutter REST API React Native Dart iOS Android +1 more Computer Science Flutter Development Software Development Mobile App Development IT Engineering Information Technology 7 days ago",
   "paid": "yes",
   "id": "8ab7b06382b1",
   "first_seen": "2026-12-11T04:56:37.224202+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "997428fbc08b": {
   "source": "Internshala",
@@ -20292,7 +19842,7 @@
   "paid": "yes",
   "id": "b902c49037f5",
   "first_seen": "2026-12-11T22:35:20.257831+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "7f063be1ee1e": {
   "source": "Telegram/fresheroffcampus",
@@ -20307,7 +19857,7 @@
   "paid": "yes",
   "id": "7f063be1ee1e",
   "first_seen": "2026-12-11T22:35:20.257831+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "e1acdd2120d0": {
   "source": "Telegram/freshershunt",
@@ -20337,7 +19887,7 @@
   "paid": "yes",
   "id": "e318c93b4354",
   "first_seen": "2026-12-11T22:35:20.257831+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "7fc57fbef2ed": {
   "source": "Telegram/freshershunt",
@@ -21297,7 +20847,7 @@
   "paid": "yes",
   "id": "8ed6727b8b61",
   "first_seen": "2026-12-12T12:47:18.708004+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "087ca36f288a": {
   "source": "jobspy/indeed",
@@ -21342,7 +20892,7 @@
   "paid": "yes",
   "id": "d497a0b4e127",
   "first_seen": "2026-12-12T12:47:18.708004+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "2714fde25973": {
   "source": "jobspy/indeed",
@@ -21432,7 +20982,7 @@
   "paid": "yes",
   "id": "496b581dbbcb",
   "first_seen": "2026-12-12T12:47:18.708004+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "50117d06934d": {
   "source": "jobspy/indeed",
@@ -21477,7 +21027,7 @@
   "paid": "yes",
   "id": "a18df3abea71",
   "first_seen": "2026-12-12T12:47:18.708004+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "02cbf4fd4468": {
   "source": "jobspy/naukri",
@@ -21567,7 +21117,7 @@
   "paid": "yes",
   "id": "7019d5453011",
   "first_seen": "2026-12-12T12:47:18.708004+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "0a40bca3f2b6": {
   "source": "jobspy/indeed",
@@ -21597,7 +21147,7 @@
   "paid": "yes",
   "id": "1a4764aacbd5",
   "first_seen": "2026-12-12T12:47:18.708004+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "c055bc3feff4": {
   "source": "jobspy/indeed",
@@ -21612,7 +21162,7 @@
   "paid": "yes",
   "id": "c055bc3feff4",
   "first_seen": "2026-12-12T12:47:18.708004+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "279d6d735cc6": {
   "source": "HN Who's Hiring",
@@ -21642,7 +21192,7 @@
   "paid": "yes",
   "id": "e919762bbd5b",
   "first_seen": "2026-12-13T07:10:11.740534+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "2b872e183904": {
   "source": "Telegram/freshershunt",
@@ -21683,11 +21233,11 @@
   "remote": true,
   "pay": "₹ 10,000 - 50,000 /month",
   "posted": "",
-  "text": "Full Stack Development UMS Associates Actively hiring Work from home ₹ 10,000 - 50,000 /month 3 Months We are seeking an intern with good understanding and expertise in software engineering and AI Java Python Data Science React Deep Learning Artificial intelligence Next.js +1 more Artificial Intelligence (AI) Computer Science Engineering Full Stack Development Web Development Information Technology IT 4 days ago",
+  "text": "Full Stack Development UMS Associates Actively hiring Work from home ₹ 10,000 - 50,000 /month 3 Months We are seeking an intern with good understanding and expertise in software engineering and AI Java Python Data Science React Deep Learning Artificial intelligence Next.js +1 more Information Technology IT Computer Science Web Development Machine Learning Full Stack Development Artificial Intelligence (AI) 4 days ago",
   "paid": "yes",
   "id": "f40f2507dbfa",
   "first_seen": "2026-12-13T07:10:11.740534+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "8f44ede47a14": {
   "source": "Internshala",
@@ -21788,11 +21338,11 @@
   "remote": true,
   "pay": "₹ 10,000 /month",
   "posted": "",
-  "text": "Data Science Reducate.ai Actively hiring Work from home ₹ 10,000 /month 6 Months As a Data Science Intern at Reducate.ai, you’ll support the team in exploring data, testing id Artificial intelligence Effective Communication Data Science Artificial Intelligence (AI) Machine Learning Education 5 days ago Job offer upto ₹ 8LPA post internship",
+  "text": "Data Science Reducate.ai Actively hiring Work from home ₹ 10,000 /month 6 Months As a Data Science Intern at Reducate.ai, you’ll support the team in exploring data, testing id Artificial intelligence Effective Communication Artificial Intelligence (AI) Machine Learning Data Science Education 5 days ago Job offer upto ₹ 8LPA post internship",
   "paid": "yes",
   "id": "6fca5a23dca4",
   "first_seen": "2026-12-13T07:10:11.740534+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "cf5a3b98ee7a": {
   "source": "Internshala",
@@ -21942,7 +21492,7 @@
   "paid": "yes",
   "id": "3b278e27830f",
   "first_seen": "2026-12-13T07:10:11.740534+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "8089fd6e7c8e": {
   "source": "jobspy/indeed",
@@ -21987,7 +21537,7 @@
   "paid": "yes",
   "id": "62b5ab639f96",
   "first_seen": "2026-12-13T07:10:11.740534+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "a3e82b143b0a": {
   "source": "jobspy/indeed",
@@ -22032,7 +21582,7 @@
   "paid": "yes",
   "id": "140b1c9b4768",
   "first_seen": "2026-12-14T02:49:11.332098+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "add6bf6f0094": {
   "source": "Telegram/freshershunt",
@@ -22047,7 +21597,7 @@
   "paid": "yes",
   "id": "add6bf6f0094",
   "first_seen": "2026-12-14T02:49:11.332098+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "e44767c7592c": {
   "source": "Telegram/freshershunt",
@@ -22073,11 +21623,11 @@
   "remote": true,
   "pay": "₹ 2,000 - 15,000 /month",
   "posted": "",
-  "text": "Data Science Thaiyari Global Private Limited Actively hiring Work from home ₹ 2,000 - 15,000 /month 1 Month As a Data Science Intern at Thaiyari Global Private Limited, you’ll work with data and practic Python Machine Learning Data Science Analytics IT Data Science Machine Learning 3 days ago Part time",
+  "text": "Data Science Thaiyari Global Private Limited Actively hiring Work from home ₹ 2,000 - 15,000 /month 1 Month As a Data Science Intern at Thaiyari Global Private Limited, you’ll work with data and practic Python Machine Learning Data Science Data Science Machine Learning Analytics IT 4 days ago Part time",
   "paid": "yes",
   "id": "a5c069d53997",
   "first_seen": "2026-12-14T02:49:11.332098+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "42353c86a4bd": {
   "source": "Internshala",
@@ -22167,7 +21717,7 @@
   "paid": "yes",
   "id": "d045b4646780",
   "first_seen": "2026-12-14T02:49:11.332098+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "40a27e1a321d": {
   "source": "jobspy/indeed",
@@ -22212,7 +21762,7 @@
   "paid": "yes",
   "id": "d528d9d6c00d",
   "first_seen": "2026-12-14T02:49:11.332098+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "d60d1a1b3952": {
   "source": "jobspy/indeed",
@@ -22227,7 +21777,7 @@
   "paid": "yes",
   "id": "d60d1a1b3952",
   "first_seen": "2026-12-14T02:49:11.332098+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "1172ed8db25f": {
   "source": "jobspy/indeed",
@@ -22272,7 +21822,7 @@
   "paid": "yes",
   "id": "267ce9796c22",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "3c225de9c2c7": {
   "source": "Telegram/internfreak",
@@ -22287,7 +21837,7 @@
   "paid": "yes",
   "id": "3c225de9c2c7",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "2712221fb9ed": {
   "source": "Telegram/freshershunt",
@@ -22302,7 +21852,7 @@
   "paid": "yes",
   "id": "2712221fb9ed",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "1a211781b061": {
   "source": "Internshala",
@@ -22403,11 +21953,11 @@
   "remote": true,
   "pay": "₹ 7,000 - 8,000 /month",
   "posted": "",
-  "text": "Artificial Intelligence (AI) Emoolar Technology Private Limited Actively hiring Work from home ₹ 7,000 - 8,000 /month 3 Months As an AI intern at Emoolar Technology Private Limited, you’ll work with the team to explore da Python Data Science Neural Networks Artificial intelligence Machine Learning Education Data Science Artificial Intelligence (AI) 3 days ago Part time",
+  "text": "Artificial Intelligence (AI) Emoolar Technology Private Limited Actively hiring Work from home ₹ 7,000 - 8,000 /month 3 Months As an AI intern at Emoolar Technology Private Limited, you’ll work with the team to explore da Python Data Science Neural Networks Artificial intelligence Machine Learning Data Science Artificial Intelligence (AI) Education 3 days ago Part time",
   "paid": "yes",
   "id": "479345b54131",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "54e9e6d922ea": {
   "source": "Internshala",
@@ -22448,11 +21998,11 @@
   "remote": true,
   "pay": "₹ 7,000 - 15,000 /month",
   "posted": "",
-  "text": "Sales & Marketing (AI GTM) Delvisor (San Francisco, United States) Actively hiring Work from home ₹ 7,000 - 15,000 /month 3 Months As an AI GTM intern at Delvisor, you’ll support practical sales and marketing work, using AI t Artificial intelligence Sales Marketing Sales Strategy Sales MBA Business Development Artificial Intelligence (AI) IT International Marketing 3 days ago International",
+  "text": "Sales & Marketing (AI GTM) Delvisor (San Francisco, United States) Actively hiring Work from home ₹ 7,000 - 15,000 /month 3 Months As an AI GTM intern at Delvisor, you’ll support practical sales and marketing work, using AI t Artificial intelligence Sales Marketing Sales Strategy Marketing MBA Sales Artificial Intelligence (AI) Business Development IT Data Science 3 days ago International",
   "paid": "yes",
   "id": "f0dc6269fb91",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "87a4993d7504": {
   "source": "Unstop",
@@ -22482,7 +22032,7 @@
   "paid": "yes",
   "id": "6d04dea87cbb",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "e1805a06ac7a": {
   "source": "jobspy/indeed",
@@ -22497,7 +22047,7 @@
   "paid": "yes",
   "id": "e1805a06ac7a",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "80847b6066c4": {
   "source": "jobspy/naukri",
@@ -22512,7 +22062,7 @@
   "paid": "yes",
   "id": "80847b6066c4",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "fc9d42b51246": {
   "source": "jobspy/indeed",
@@ -22542,7 +22092,7 @@
   "paid": "yes",
   "id": "cdec8ae5d44d",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "3dac985ce4f3": {
   "source": "jobspy/indeed",
@@ -22602,7 +22152,7 @@
   "paid": "yes",
   "id": "9ebef1a13bec",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "3de8793c5e81": {
   "source": "jobspy/indeed",
@@ -22617,7 +22167,7 @@
   "paid": "yes",
   "id": "3de8793c5e81",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "d36f506365eb": {
   "source": "jobspy/indeed",
@@ -22647,7 +22197,7 @@
   "paid": "yes",
   "id": "bfc8446ea671",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T17:45:06.674528+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "0666d1f34deb": {
   "source": "jobspy/indeed",
@@ -22722,7 +22272,7 @@
   "paid": "yes",
   "id": "df305bd175ec",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "f8d41d4b0c2a": {
   "source": "jobspy/indeed",
@@ -22767,7 +22317,7 @@
   "paid": "yes",
   "id": "963199f7b8ff",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "d66425209df5": {
   "source": "jobspy/indeed",
@@ -22782,7 +22332,7 @@
   "paid": "yes",
   "id": "d66425209df5",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "4e717c423a50": {
   "source": "jobspy/indeed",
@@ -22842,7 +22392,7 @@
   "paid": "yes",
   "id": "e1b1600e964e",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "a0efb077b3d1": {
   "source": "jobspy/indeed",
@@ -22857,7 +22407,7 @@
   "paid": "yes",
   "id": "a0efb077b3d1",
   "first_seen": "2026-12-14T23:45:09.736877+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "590cb6c6d0ad": {
   "source": "jobspy/indeed",
@@ -22958,11 +22508,11 @@
   "remote": true,
   "pay": "₹ 12,000 - 24,000 /month",
   "posted": "",
-  "text": "Python Development Qubixo Actively hiring Work from home ₹ 12,000 - 24,000 /month 3 Months We are seeking a talented Python development intern to join our dynamic team at Qubixo. If you HTML CSS Python Django Machine Learning REST API Flask Python/Django IT Engineering Computer Science Backend Development Web Development Information Technology 2 days ago",
+  "text": "Python Development Qubixo Actively hiring Work from home ₹ 12,000 - 24,000 /month 3 Months We are seeking a talented Python development intern to join our dynamic team at Qubixo. If you HTML CSS Python Django Machine Learning REST API Flask Python/Django Software Development Web Development Engineering Machine Learning Backend Development IT 2 days ago",
   "paid": "yes",
   "id": "72b050ea2d8f",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "923cf485d833": {
   "source": "Internshala",
@@ -22977,7 +22527,7 @@
   "paid": "yes",
   "id": "923cf485d833",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "8a15056528e2": {
   "source": "Internshala",
@@ -23003,11 +22553,11 @@
   "remote": true,
   "pay": "₹ 5,000 /month",
   "posted": "",
-  "text": "Voice Recording & AI Training - Urdu Speaker Renan Partners Actively hiring Work from home ₹ 5,000 /month 1 Month We are looking for interns who are interested in artificial intelligence (AI) and are fluent i Attention to Detail Voiceover Urdu Proficiency(Spoken) Urdu Proficiency(Written) Transcription Voice-over artist 1 day ago Be an early applicant",
+  "text": "Voice Recording & AI Training - Urdu Speaker Renan Partners Actively hiring Work from home ₹ 5,000 /month 1 Month We are looking for interns who are interested in artificial intelligence (AI) and are fluent i Attention to Detail Voiceover Urdu Proficiency(Spoken) Urdu Proficiency(Written) Transcription Voice-over artist 2 days ago",
   "paid": "yes",
   "id": "042c84d607a8",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T03:45:57.177051+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "715f03f3a33c": {
   "source": "Internshala",
@@ -23022,7 +22572,7 @@
   "paid": "yes",
   "id": "715f03f3a33c",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T17:45:06.674528+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "5e99fbeb1a92": {
   "source": "Internshala",
@@ -23097,7 +22647,7 @@
   "paid": "yes",
   "id": "5154eab0f1cc",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "29773a24bce5": {
   "source": "Internshala",
@@ -23127,7 +22677,7 @@
   "paid": "yes",
   "id": "048ea2803649",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "cd3202762012": {
   "source": "Internshala",
@@ -23142,7 +22692,7 @@
   "paid": "yes",
   "id": "cd3202762012",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "e5d7e6686dc6": {
   "source": "Internshala",
@@ -23202,7 +22752,7 @@
   "paid": "yes",
   "id": "f7c0aa5cd782",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T17:45:06.674528+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "65750497de61": {
   "source": "Internshala",
@@ -23213,11 +22763,11 @@
   "remote": true,
   "pay": "₹ 3,000 - 5,000 /month",
   "posted": "",
-  "text": "Software Engineering Esyacura Medical Technologies Private Limited Actively hiring Work from home ₹ 3,000 - 5,000 /month 3 Months Selected intern's day-to-day responsibilities include writing code, solving problems, and brai Java JavaScript Python Git Problem Solving Artificial intelligence Programming Software Development Java Computer Science Hospitals/Healthcare Information Technology Backend Development 2 days ago",
+  "text": "Software Engineering Esyacura Medical Technologies Private Limited Actively hiring Work from home ₹ 3,000 - 5,000 /month 3 Months Selected intern's day-to-day responsibilities include writing code, solving problems, and brai Java JavaScript Python Git Problem Solving Artificial intelligence Engineering Programming Java Software Development Backend Development Information Technology Python/Django 2 days ago",
   "paid": "yes",
   "id": "65750497de61",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "55508dfe8d57": {
   "source": "Internshala",
@@ -23292,7 +22842,7 @@
   "paid": "yes",
   "id": "e9066006e603",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "e69dfce3d31c": {
   "source": "jobspy/naukri",
@@ -23307,7 +22857,7 @@
   "paid": "yes",
   "id": "e69dfce3d31c",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "867f73708970": {
   "source": "jobspy/indeed",
@@ -23427,7 +22977,7 @@
   "paid": "yes",
   "id": "bf4331312706",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "a490d68971c2": {
   "source": "jobspy/indeed",
@@ -23442,7 +22992,7 @@
   "paid": "yes",
   "id": "a490d68971c2",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "9ef982b36267": {
   "source": "jobspy/indeed",
@@ -23502,7 +23052,7 @@
   "paid": "yes",
   "id": "20af15d735c8",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "676a532f5216": {
   "source": "jobspy/naukri",
@@ -23517,7 +23067,7 @@
   "paid": "yes",
   "id": "676a532f5216",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "c92e0d8b29fc": {
   "source": "jobspy/indeed",
@@ -23532,7 +23082,7 @@
   "paid": "yes",
   "id": "c92e0d8b29fc",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "f0a511658ef1": {
   "source": "jobspy/indeed",
@@ -23547,7 +23097,7 @@
   "paid": "yes",
   "id": "f0a511658ef1",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "ee2ee2eb2c00": {
   "source": "jobspy/indeed",
@@ -23577,7 +23127,7 @@
   "paid": "yes",
   "id": "4b56f85f0b22",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "ee4ca53a8a39": {
   "source": "jobspy/indeed",
@@ -23592,7 +23142,7 @@
   "paid": "yes",
   "id": "ee4ca53a8a39",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "5ea376d8d6b1": {
   "source": "jobspy/indeed",
@@ -23622,7 +23172,7 @@
   "paid": "yes",
   "id": "395194939703",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "26423c35beb5": {
   "source": "jobspy/naukri",
@@ -23637,7 +23187,7 @@
   "paid": "yes",
   "id": "26423c35beb5",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "0faf2124ed24": {
   "source": "jobspy/indeed",
@@ -23652,7 +23202,7 @@
   "paid": "yes",
   "id": "0faf2124ed24",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "ca620a8ca760": {
   "source": "jobspy/indeed",
@@ -23667,7 +23217,7 @@
   "paid": "yes",
   "id": "ca620a8ca760",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "4f16be8b9467": {
   "source": "jobspy/indeed",
@@ -23727,7 +23277,7 @@
   "paid": "yes",
   "id": "5e47e41f3376",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "55a8f26c71b5": {
   "source": "jobspy/indeed",
@@ -23742,7 +23292,7 @@
   "paid": "yes",
   "id": "55a8f26c71b5",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "a66bf1eddb19": {
   "source": "jobspy/indeed",
@@ -23757,7 +23307,7 @@
   "paid": "yes",
   "id": "a66bf1eddb19",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "b08bce40d46e": {
   "source": "jobspy/indeed",
@@ -23772,7 +23322,7 @@
   "paid": "yes",
   "id": "b08bce40d46e",
   "first_seen": "2026-12-15T17:23:35.151749+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "819d346ad326": {
   "source": "jobspy/indeed",
@@ -23888,11 +23438,11 @@
   "remote": true,
   "pay": "₹ 13,000 - 21,000 /month",
   "posted": "",
-  "text": "Web Development CortX Digital Actively hiring Work from home ₹ 13,000 - 21,000 /month 6 Months We're looking for a full-time web development intern who builds stunning, 3D-rich websites usi MySQL HTML CSS JavaScript WordPress Three.js Engineering Information Technology Computer Science IT Web Development 1 day ago",
+  "text": "Web Development CortX Digital Actively hiring Work from home ₹ 13,000 - 21,000 /month 6 Months We're looking for a full-time web development intern who builds stunning, 3D-rich websites usi MySQL HTML CSS JavaScript WordPress Three.js IT Engineering Web Development Computer Science Information Technology 1 day ago",
   "paid": "yes",
   "id": "ff6f057db7c4",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "8deedc53ca8a": {
   "source": "Internshala",
@@ -23903,11 +23453,11 @@
   "remote": true,
   "pay": "₹ 26,000 - 27,500 /month",
   "posted": "",
-  "text": "Data Analytics AKS Tech Actively hiring Work from home ₹ 26,000 - 27,500 /month 3 Months As a Data Analytics intern, you will have the exciting opportunity to apply your Python, SQL, Python SQL Data Analytics MS-Excel Data Science Data Interpretation Power BI +6 more IT Analytics Data Science 1 day ago Job offer upto ₹ 8LPA post internship",
+  "text": "Data Analytics AKS Tech Actively hiring Work from home ₹ 26,000 - 27,500 /month 3 Months As a Data Analytics intern, you will have the exciting opportunity to apply your Python, SQL, Python SQL Data Analytics MS-Excel Data Science Data Interpretation Power BI +6 more Data Science IT Analytics 1 day ago Job offer upto ₹ 8LPA post internship",
   "paid": "yes",
   "id": "8deedc53ca8a",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "0e79fb46ac72": {
   "source": "Internshala",
@@ -23918,11 +23468,11 @@
   "remote": true,
   "pay": "₹ 12,000 - 24,000 /month",
   "posted": "",
-  "text": "Cyber Security Qubixo Actively hiring Work from home ₹ 12,000 - 24,000 /month 3 Months As a cybersecurity intern at Qubixo, you will have the opportunity to work on cutting-edge pro Python Computer Networking Linux Ethical Hacking VAPT Web Application Security IT Computer Science Engineering Information Technology Cyber Security 1 day ago",
+  "text": "Cyber Security Qubixo Actively hiring Work from home ₹ 12,000 - 24,000 /month 3 Months As a cybersecurity intern at Qubixo, you will have the opportunity to work on cutting-edge pro Python Computer Networking Linux Ethical Hacking VAPT Web Application Security IT Information Technology Cyber Security Engineering Computer Science 1 day ago",
   "paid": "yes",
   "id": "0e79fb46ac72",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "161d59be85c0": {
   "source": "Internshala",
@@ -23948,11 +23498,11 @@
   "remote": true,
   "pay": "₹ 12,000 - 25,000 /month",
   "posted": "",
-  "text": "Java Development Qubixo Actively hiring Work from home ₹ 12,000 - 25,000 /month 3 Months We are seeking a dynamic Java Development intern to join our team at Qubixo. If you are passio Java MySQL JSP J2EE Hibernate ORM(Java) Spring MVC Software Development IT Java Computer Science Engineering Web Development Information Technology 1 day ago",
+  "text": "Java Development Qubixo Actively hiring Work from home ₹ 12,000 - 25,000 /month 3 Months We are seeking a dynamic Java Development intern to join our team at Qubixo. If you are passio Java MySQL JSP J2EE Hibernate ORM(Java) Spring MVC Computer Science Software Development Web Development Java Engineering Information Technology IT 1 day ago",
   "paid": "yes",
   "id": "1ed6f5b2b1ca",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "690ba991d477": {
   "source": "Internshala",
@@ -23963,11 +23513,11 @@
   "remote": true,
   "pay": "₹ 12,000 - 24,000 /month",
   "posted": "",
-  "text": "Web Development Qubixo Actively hiring Work from home ₹ 12,000 - 24,000 /month 3 Months We are seeking a talented Web Development intern to join our team at Qubixo. If you are passio PHP MySQL HTML CSS JavaScript jQuery WordPress +3 more Engineering PHP Development Wordpress Development Web Development Node.js Development IT Information Technology 1 day ago",
+  "text": "Web Development Qubixo Actively hiring Work from home ₹ 12,000 - 24,000 /month 3 Months We are seeking a talented Web Development intern to join our team at Qubixo. If you are passio PHP MySQL HTML CSS JavaScript jQuery WordPress +3 more Node.js Development PHP Development Wordpress Development IT Javascript Development Computer Science Engineering 1 day ago",
   "paid": "yes",
   "id": "690ba991d477",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "5fc44a9c5702": {
   "source": "Internshala",
@@ -23978,11 +23528,11 @@
   "remote": true,
   "pay": "₹ 26,000 - 28,000 /month",
   "posted": "",
-  "text": "Electronics Engineering Nexaora Actively hiring Work from home ₹ 26,000 - 28,000 /month 6 Months As an electronics engineering intern at After Passout Private Limited, you will have the oppor Python ARM Microcontroller Raspberry Pi Embedded Systems Arduino Circuit Design C Programming +3 more Education Embedded Systems Engineering Electronics Internet of Things (IoT) 1 day ago Job offer upto ₹ 8LPA post internship",
+  "text": "Electronics Engineering Nexaora Actively hiring Work from home ₹ 26,000 - 28,000 /month 6 Months As an electronics engineering intern at After Passout Private Limited, you will have the oppor Python ARM Microcontroller Raspberry Pi Embedded Systems Arduino Circuit Design C Programming +3 more Education Engineering Electronics Embedded Systems Internet of Things (IoT) 1 day ago Job offer upto ₹ 8LPA post internship",
   "paid": "yes",
   "id": "5fc44a9c5702",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "4f6d04959403": {
   "source": "Internshala",
@@ -23993,11 +23543,11 @@
   "remote": true,
   "pay": "₹ 12,000 - 25,000 /month",
   "posted": "",
-  "text": "Data Analytics Qubixo Actively hiring Work from home ₹ 12,000 - 25,000 /month 3 Months We are thrilled to announce an exciting opportunity for a Data Analytics intern at Qubixo! If Python SQL Data Analytics MS-Excel Data Science Power BI Tableau Analytics Data Science IT 1 day ago",
+  "text": "Data Analytics Qubixo Actively hiring Work from home ₹ 12,000 - 25,000 /month 3 Months We are thrilled to announce an exciting opportunity for a Data Analytics intern at Qubixo! If Python SQL Data Analytics MS-Excel Data Science Power BI Tableau Data Science Analytics IT 1 day ago",
   "paid": "yes",
   "id": "4f6d04959403",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "e9d5a51a0155": {
   "source": "Internshala",
@@ -24008,11 +23558,11 @@
   "remote": true,
   "pay": "₹ 12,000 - 24,000 /month",
   "posted": "",
-  "text": "Machine Learning Qubixo Actively hiring Work from home ₹ 12,000 - 24,000 /month 3 Months As a Machine Learning intern at Qubixo, you will have the opportunity to work with cutting-edg Python Data Analytics Machine Learning R Programming Data Science Natural Language Processing (NLP) Deep Learning +1 more Machine Learning IT Artificial Intelligence (AI) Data Science 1 day ago",
+  "text": "Machine Learning Qubixo Actively hiring Work from home ₹ 12,000 - 24,000 /month 3 Months As a Machine Learning intern at Qubixo, you will have the opportunity to work with cutting-edg Python Data Analytics Machine Learning R Programming Data Science Natural Language Processing (NLP) Deep Learning +1 more Data Science IT Artificial Intelligence (AI) Machine Learning 1 day ago",
   "paid": "yes",
   "id": "e9d5a51a0155",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "caaa6a668526": {
   "source": "Unstop",
@@ -24042,7 +23592,7 @@
   "paid": "yes",
   "id": "aeec622e6b76",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "2b4cf248a399": {
   "source": "jobspy/indeed",
@@ -24057,7 +23607,7 @@
   "paid": "yes",
   "id": "2b4cf248a399",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "c3e5a04d701a": {
   "source": "jobspy/indeed",
@@ -24087,7 +23637,7 @@
   "paid": "yes",
   "id": "92e9a62e0cd2",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "9f98b91164ae": {
   "source": "jobspy/naukri",
@@ -24102,7 +23652,7 @@
   "paid": "yes",
   "id": "9f98b91164ae",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "f0f0a2d7fcab": {
   "source": "jobspy/indeed",
@@ -24117,7 +23667,7 @@
   "paid": "yes",
   "id": "f0f0a2d7fcab",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "73a3e02df16f": {
   "source": "jobspy/indeed",
@@ -24147,7 +23697,7 @@
   "paid": "yes",
   "id": "bf0eeab822f7",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "6bf0e773e97f": {
   "source": "jobspy/indeed",
@@ -24162,7 +23712,7 @@
   "paid": "yes",
   "id": "6bf0e773e97f",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "6be67c9cafa7": {
   "source": "jobspy/indeed",
@@ -24177,7 +23727,7 @@
   "paid": "yes",
   "id": "6be67c9cafa7",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "f4723c4e06cb": {
   "source": "jobspy/indeed",
@@ -24192,7 +23742,7 @@
   "paid": "yes",
   "id": "f4723c4e06cb",
   "first_seen": "2026-12-16T08:13:16.118469+00:00",
-  "last_seen": "2026-12-17T12:00:18.013369+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "99fccda96892": {
   "source": "jobspy/indeed",
@@ -24237,7 +23787,7 @@
   "paid": "yes",
   "id": "1842f7025faf",
   "first_seen": "2026-12-16T20:31:27.333836+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "1c02f4e66582": {
   "source": "Telegram/fresheroffcampus",
@@ -24252,7 +23802,7 @@
   "paid": "yes",
   "id": "1c02f4e66582",
   "first_seen": "2026-12-16T20:31:27.333836+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "517c767f128f": {
   "source": "Telegram/freshershunt",
@@ -24312,7 +23862,7 @@
   "paid": "yes",
   "id": "216c23cc541d",
   "first_seen": "2026-12-16T20:31:27.333836+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "6fdac5f546ac": {
   "source": "jobspy/indeed",
@@ -24327,7 +23877,7 @@
   "paid": "yes",
   "id": "6fdac5f546ac",
   "first_seen": "2026-12-16T20:31:27.333836+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "c603a55f338f": {
   "source": "jobspy/indeed",
@@ -24342,7 +23892,7 @@
   "paid": "yes",
   "id": "c603a55f338f",
   "first_seen": "2026-12-16T20:31:27.333836+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "75740a66988c": {
   "source": "jobspy/indeed",
@@ -24402,7 +23952,7 @@
   "paid": "yes",
   "id": "d3988d26c862",
   "first_seen": "2026-12-16T20:31:27.333836+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "a63bba725671": {
   "source": "jobspy/indeed",
@@ -24417,7 +23967,7 @@
   "paid": "yes",
   "id": "a63bba725671",
   "first_seen": "2026-12-16T20:31:27.333836+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "eb2c8961376d": {
   "source": "jobspy/indeed",
@@ -24462,7 +24012,7 @@
   "paid": "yes",
   "id": "db4888d309db",
   "first_seen": "2026-12-16T20:31:27.333836+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "f24c6a366d0d": {
   "source": "jobspy/naukri",
@@ -24492,7 +24042,7 @@
   "paid": "yes",
   "id": "ff0cac990e06",
   "first_seen": "2026-12-16T20:31:27.333836+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "04dbfc590963": {
   "source": "jobspy/indeed",
@@ -24507,7 +24057,7 @@
   "paid": "yes",
   "id": "04dbfc590963",
   "first_seen": "2026-12-16T20:31:27.333836+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "0ebb58ce2f6c": {
   "source": "Telegram/internfreak",
@@ -24522,7 +24072,7 @@
   "paid": "yes",
   "id": "0ebb58ce2f6c",
   "first_seen": "2026-12-17T03:45:57.177051+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "07ca12e816da": {
   "source": "Telegram/fresheroffcampus",
@@ -24537,7 +24087,7 @@
   "paid": "yes",
   "id": "07ca12e816da",
   "first_seen": "2026-12-17T03:45:57.177051+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "dd2b791d3191": {
   "source": "jobspy/indeed",
@@ -24552,7 +24102,7 @@
   "paid": "yes",
   "id": "dd2b791d3191",
   "first_seen": "2026-12-17T03:45:57.177051+00:00",
-  "last_seen": "2026-12-17T17:45:06.674528+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "bb3d9c3d526f": {
   "source": "jobspy/indeed",
@@ -24567,7 +24117,7 @@
   "paid": "yes",
   "id": "bb3d9c3d526f",
   "first_seen": "2026-12-17T03:45:57.177051+00:00",
-  "last_seen": "2026-12-17T17:45:06.674528+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "db311ff0ddf0": {
   "source": "jobspy/indeed",
@@ -24582,7 +24132,7 @@
   "paid": "yes",
   "id": "db311ff0ddf0",
   "first_seen": "2026-12-17T03:45:57.177051+00:00",
-  "last_seen": "2026-12-17T03:45:57.177051+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "9510aa9bbbfe": {
   "source": "jobspy/indeed",
@@ -24597,7 +24147,7 @@
   "paid": "yes",
   "id": "9510aa9bbbfe",
   "first_seen": "2026-12-17T03:45:57.177051+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "49b32755531d": {
   "source": "Telegram/internfreak",
@@ -24612,7 +24162,7 @@
   "paid": "yes",
   "id": "49b32755531d",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "940028bd1b57": {
   "source": "Internshala",
@@ -24623,11 +24173,11 @@
   "remote": true,
   "pay": "₹ 5,000 - 10,000 /month",
   "posted": "",
-  "text": "Android App Development & REST API (Express.js) Internship ColourDrive Work from home ₹ 5,000 - 10,000 /month 6 Months At ColourDrive Home Solutions, you will work on real-world Android applications and CRM backen CodeIgniter Express.js REST API Android Prisma ORM Real Estate Computer Science Mobile App Development Node.js Development Backend Development Android App Development Engineering Few hours ago",
+  "text": "Android App Development & REST API (Express.js) Internship ColourDrive Work from home ₹ 5,000 - 10,000 /month 6 Months At ColourDrive Home Solutions, you will work on real-world Android applications and CRM backen CodeIgniter Express.js REST API Android Prisma ORM Information Technology Node.js Development Android App Development Engineering Real Estate Mobile App Development Web Development Today",
   "paid": "yes",
   "id": "940028bd1b57",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "f9acab8d5379": {
   "source": "Internshala",
@@ -24653,11 +24203,11 @@
   "remote": true,
   "pay": "₹ 12,000 - 19,000 /month",
   "posted": "",
-  "text": "Web Development Kidsneuron Actively hiring Work from home ₹ 12,000 - 19,000 /month 3 Months Are you a talented Web Development intern with a passion for creating innovative and user-frie PHP MySQL HTML CSS JavaScript jQuery WordPress +3 more Wordpress Development Node.js Development Education Engineering Web Development Computer Science PHP Development Today",
+  "text": "Web Development Kidsneuron Actively hiring Work from home ₹ 12,000 - 19,000 /month 3 Months Are you a talented Web Development intern with a passion for creating innovative and user-frie PHP MySQL HTML CSS JavaScript jQuery WordPress +3 more Information Technology Education Engineering Web Development Front End Development Computer Science PHP Development Today",
   "paid": "yes",
   "id": "faf1b263415a",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "20c193a1e5c0": {
   "source": "Internshala",
@@ -24668,11 +24218,11 @@
   "remote": true,
   "pay": "₹ 10,000 - 20,000 /month",
   "posted": "",
-  "text": "Python Development Kidsneuron Actively hiring Work from home ₹ 10,000 - 20,000 /month 3 Months As a Python Development Intern at Kidsneuron, you will have the exciting opportunity to work o HTML CSS Python Django Machine Learning REST API Flask Python/Django Education Information Technology Computer Science Backend Development Software Development Machine Learning Today",
+  "text": "Python Development Kidsneuron Actively hiring Work from home ₹ 10,000 - 20,000 /month 3 Months As a Python Development Intern at Kidsneuron, you will have the exciting opportunity to work o HTML CSS Python Django Machine Learning REST API Flask Python/Django Information Technology Machine Learning Backend Development Computer Science Software Development Engineering Today",
   "paid": "yes",
   "id": "20c193a1e5c0",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "c695efe4f36c": {
   "source": "Internshala",
@@ -24683,11 +24233,11 @@
   "remote": true,
   "pay": "₹ 12,000 - 19,000 /month",
   "posted": "",
-  "text": "Machine Learning Kidsneuron Actively hiring Work from home ₹ 12,000 - 19,000 /month 3 Months As a machine learning intern at Kidsneuron, you will work on cutting-edge projects in the fiel Python Data Analytics Machine Learning R Programming Data Science Natural Language Processing (NLP) Deep Learning +1 more Machine Learning Artificial Intelligence (AI) Education Data Science Today",
+  "text": "Machine Learning Kidsneuron Actively hiring Work from home ₹ 12,000 - 19,000 /month 3 Months As a machine learning intern at Kidsneuron, you will work on cutting-edge projects in the fiel Python Data Analytics Machine Learning R Programming Data Science Natural Language Processing (NLP) Deep Learning +1 more Data Science Education Artificial Intelligence (AI) Machine Learning Today",
   "paid": "yes",
   "id": "c695efe4f36c",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "7db09cc84631": {
   "source": "jobspy/indeed",
@@ -24717,7 +24267,7 @@
   "paid": "yes",
   "id": "580b66204915",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "37a043112e06": {
   "source": "jobspy/indeed",
@@ -24732,7 +24282,7 @@
   "paid": "yes",
   "id": "37a043112e06",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "fdfbc3b16e0a": {
   "source": "jobspy/indeed",
@@ -24747,7 +24297,7 @@
   "paid": "yes",
   "id": "fdfbc3b16e0a",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "caa93cdf721a": {
   "source": "jobspy/indeed",
@@ -24762,7 +24312,7 @@
   "paid": "yes",
   "id": "caa93cdf721a",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "bde95013dc52": {
   "source": "jobspy/indeed",
@@ -24792,7 +24342,7 @@
   "paid": "yes",
   "id": "0126a20d7f7e",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "a7e8d902a997": {
   "source": "jobspy/indeed",
@@ -24822,7 +24372,7 @@
   "paid": "yes",
   "id": "61a1de731ceb",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "48c229eadda0": {
   "source": "jobspy/indeed",
@@ -24837,7 +24387,7 @@
   "paid": "yes",
   "id": "48c229eadda0",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "b7c426044de9": {
   "source": "jobspy/indeed",
@@ -24852,7 +24402,7 @@
   "paid": "yes",
   "id": "b7c426044de9",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T17:45:06.674528+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "d1ea31947326": {
   "source": "jobspy/indeed",
@@ -24867,7 +24417,7 @@
   "paid": "yes",
   "id": "d1ea31947326",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T17:45:06.674528+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "b3538b9a18d9": {
   "source": "jobspy/indeed",
@@ -24882,7 +24432,7 @@
   "paid": "yes",
   "id": "b3538b9a18d9",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T12:00:18.013369+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "cbe25df2ebd0": {
   "source": "jobspy/indeed",
@@ -24897,7 +24447,7 @@
   "paid": "yes",
   "id": "cbe25df2ebd0",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T12:00:18.013369+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "1d899f6d7b45": {
   "source": "jobspy/naukri",
@@ -24927,7 +24477,7 @@
   "paid": "yes",
   "id": "49f3ca2613a4",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "4b5f3911a4c1": {
   "source": "jobspy/indeed",
@@ -24972,7 +24522,7 @@
   "paid": "yes",
   "id": "98f0336e8050",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "2f1f34824d1e": {
   "source": "jobspy/indeed",
@@ -24987,7 +24537,7 @@
   "paid": "yes",
   "id": "2f1f34824d1e",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "d07eb98c737e": {
   "source": "jobspy/indeed",
@@ -25002,7 +24552,7 @@
   "paid": "yes",
   "id": "d07eb98c737e",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "ceb0631096db": {
   "source": "jobspy/naukri",
@@ -25077,7 +24627,7 @@
   "paid": "yes",
   "id": "3539c466b274",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "2ccaac7888dc": {
   "source": "jobspy/indeed",
@@ -25092,7 +24642,7 @@
   "paid": "yes",
   "id": "2ccaac7888dc",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "64eee28e4d1c": {
   "source": "jobspy/indeed",
@@ -25107,7 +24657,7 @@
   "paid": "yes",
   "id": "64eee28e4d1c",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "43eb6f6d51c9": {
   "source": "jobspy/indeed",
@@ -25122,7 +24672,7 @@
   "paid": "yes",
   "id": "43eb6f6d51c9",
   "first_seen": "2026-12-17T12:00:18.013369+00:00",
-  "last_seen": "2026-12-17T12:00:18.013369+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "2d21b63ba6f8": {
   "source": "jobspy/indeed",
@@ -25167,7 +24717,7 @@
   "paid": "yes",
   "id": "5897030ceb4a",
   "first_seen": "2026-12-17T17:45:06.674528+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "32c6850619ee": {
   "source": "Telegram/fresheroffcampus",
@@ -25182,7 +24732,7 @@
   "paid": "yes",
   "id": "32c6850619ee",
   "first_seen": "2026-12-17T17:45:06.674528+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "62c97d451534": {
   "source": "Internshala",
@@ -25208,11 +24758,11 @@
   "remote": true,
   "pay": "₹ 1,000 - 1,500 /month",
   "posted": "",
-  "text": "Mobile App Testing NTM Labs Work from home ₹ 1,000 - 1,500 /month 1 Month As a mobile app testing intern at NTM Labs, you’ll help assess app quality by exploring featur Manual Testing Information Technology IT Mobile App Development Computer Science Software Testing Engineering Few hours ago Part time",
+  "text": "Mobile App Testing NTM Labs Work from home ₹ 1,000 - 1,500 /month 1 Month As a mobile app testing intern at NTM Labs, you’ll help assess app quality by exploring featur Manual Testing Information Technology Software Testing Mobile App Development IT Computer Science Engineering Today Part time",
   "paid": "yes",
   "id": "694a056be87a",
   "first_seen": "2026-12-17T17:45:06.674528+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "b3e6ae976e56": {
   "source": "jobspy/indeed",
@@ -25227,7 +24777,7 @@
   "paid": "yes",
   "id": "b3e6ae976e56",
   "first_seen": "2026-12-17T17:45:06.674528+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "5d07f56470a4": {
   "source": "jobspy/indeed",
@@ -25242,7 +24792,7 @@
   "paid": "yes",
   "id": "5d07f56470a4",
   "first_seen": "2026-12-17T17:45:06.674528+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "2f8728f8f860": {
   "source": "jobspy/indeed",
@@ -25257,7 +24807,7 @@
   "paid": "yes",
   "id": "2f8728f8f860",
   "first_seen": "2026-12-17T17:45:06.674528+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "fa6a3a6f24fc": {
   "source": "jobspy/indeed",
@@ -25287,7 +24837,7 @@
   "paid": "yes",
   "id": "efcbba08d9ce",
   "first_seen": "2026-12-17T17:45:06.674528+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "ee6b878b7db0": {
   "source": "jobspy/naukri",
@@ -25302,7 +24852,7 @@
   "paid": "yes",
   "id": "ee6b878b7db0",
   "first_seen": "2026-12-17T17:45:06.674528+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "0e798c3d7fc5": {
   "source": "jobspy/naukri",
@@ -25332,7 +24882,7 @@
   "paid": "yes",
   "id": "e57009780405",
   "first_seen": "2026-12-17T17:45:06.674528+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "3a1a8e602413": {
   "source": "Telegram/freshershunt",
@@ -25347,7 +24897,7 @@
   "paid": "yes",
   "id": "3a1a8e602413",
   "first_seen": "2026-12-17T21:35:50.236050+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "a49f7970e89f": {
   "source": "jobspy/indeed",
@@ -25362,7 +24912,7 @@
   "paid": "yes",
   "id": "a49f7970e89f",
   "first_seen": "2026-12-17T21:35:50.236050+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  },
  "d75c76d5bda1": {
   "source": "jobspy/indeed",
@@ -25377,6 +24927,21 @@
   "paid": "yes",
   "id": "d75c76d5bda1",
   "first_seen": "2026-12-17T21:35:50.236050+00:00",
-  "last_seen": "2026-12-17T21:35:50.236050+00:00"
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
+ },
+ "c0a6526e12d9": {
+  "source": "jobspy/indeed",
+  "title": "Solar Rooftop GTE",
+  "company": "TechB Energy",
+  "url": "https://in.indeed.com/viewjob?jk=5aaa3d9f358dbc52",
+  "location": "MH, India",
+  "remote": null,
+  "pay": "13000.0-35000.0 INR/monthly",
+  "posted": "2026-12-17T00:00:00+00:00",
+  "text": "**About Us** TechB Energy LLP is a renewable energy company specializing in solar rooftop installation, commissioning, documentation, and maintenance for residential, commercial, and industrial clients. **Role Overview** We are looking for a Graduate Trainee Engineer to support the execution of our rooftop solar EPC projects. You will assist with site surveys, on-site coordination, documentation, and project tracking to make sure projects are delivered on time and to quality standards. **Key Responsibilities** * Assist in site surveys and feasibility checks * Support on-site execution and coor",
+  "paid": "yes",
+  "id": "c0a6526e12d9",
+  "first_seen": "2026-12-18T02:59:11.566304+00:00",
+  "last_seen": "2026-12-18T02:59:11.566304+00:00"
  }
 }

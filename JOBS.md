@@ -1,14 +1,12 @@
 # Fresh remote & paid internships / jobs
 
-_Updated 2026-12-17 21:35 UTC · 510 active · 3 new this run · 3362 raw listings scanned_
+_Updated 2026-12-18 02:59 UTC · 511 active · 1 new this run · 3413 raw listings scanned_
 
 ## New this run
 
 | Role | Company | Location | Pay (paid?) | Source | Posted | Apply |
 |---|---|---|---|---|---|---|
-| 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-12-17 | [Apply](https://freshershunt.in/target-apprenticeship-2027/) |
-| Graduate Trainee Engineer | The Language Bureau | MH, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=d18d690e1ed15431) |
-| NATS Trainee - B. Tech Fresher | Greysim Learning Foundation | MH, India | 18000.0-22000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=9ebd8f9f29f0088b) |
+| Solar Rooftop GTE | TechB Energy | MH, India | 13000.0-35000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=5aaa3d9f358dbc52) |
 
 ## All active (newest first)
 
@@ -72,6 +70,7 @@ _Updated 2026-12-17 21:35 UTC · 510 active · 3 new this run · 3362 raw listin
 | GET (Graduate Engineer Trainee) | PRC Transline | GJ, India | 25000.0-35000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=848e2e9210e26634) |
 | Graduate Trainee Engineer | The Language Bureau | MH, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=d18d690e1ed15431) |
 | NATS Trainee - B. Tech Fresher | Greysim Learning Foundation | MH, India | 18000.0-22000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=9ebd8f9f29f0088b) |
+| Solar Rooftop GTE | TechB Energy | MH, India | 13000.0-35000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=5aaa3d9f358dbc52) |
 | AI Engineer Internship | Prexora Media | - | - (yes) | Unstop | 2026-12-16 | [Apply](https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608) |
 | Data Science Trainee - Python & ML Training | Nucot | Bengaluru, India | 49999.0-49999.0 INR/monthly (yes) | jobspy/naukri | 2026-12-16 | [Apply](https://www.naukri.com/job-listings-data-science-trainee-python-ml-training-nucot-bengaluru-0-to-1-years-161226501470) |
 | Amazon Is Hiring For System Development Engineer I, Transportation Financial System |  | - | - (yes) | Telegram/internfreak | 2026-12-16 | [Apply](https://atoz.amazon/en-us/jobs/job/10628226) |
@@ -413,7 +412,6 @@ _Updated 2026-12-17 21:35 UTC · 510 active · 3 new this run · 3362 raw listin
 | HR Intern | Allo Innoware | Remote, India | 8000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=7090497d148964f9) |
 | Counselling Intern | Newton School of Technology | KA, India | 15000.0-18000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=36b8b9289b31a435) |
 | Football Performance Analyst Intern Role | StepOut | Remote, India | 10000.0-120000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=573b7c383f6dfce7) |
-| Founder's Office Intern | Horrazon Intelligence Private Limited | Remote, India | - (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=679999cb2c2f1c44) |
 
 ## Source health
 
@@ -426,11 +424,11 @@ _Updated 2026-12-17 21:35 UTC · 510 active · 3 new this run · 3362 raw listin
 - **jobicy**: 126 fetched → 2 matched
 - **hn_whoishiring**: 397 fetched → 0 matched
 - **reddit**: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/forhire/new/.rss) → 0 matched
-- **telegram**: 100 fetched → 22 matched
-- **internshala**: 509 fetched → 39 matched
+- **telegram**: 100 fetched → 21 matched
+- **internshala**: 509 fetched → 38 matched
 - **unstop**: FAILED (HTTPError: 403 Client Error: Forbidden for url: https://unstop.com/api/public/opportunity/s) → 0 matched
-- **yc**: 37 fetched → 0 matched
-- **jobspy**: 569 fetched → 106 matched
+- **yc**: 36 fetched → 0 matched
+- **jobspy**: 624 fetched → 92 matched
 - **rss**: 0 fetched → 0 matched
 - **interndoor**: 0 fetched → 0 matched
 - **wellfound**: 0 fetched → 0 matched
@@ -438,4 +436,4 @@ _Updated 2026-12-17 21:35 UTC · 510 active · 3 new this run · 3362 raw listin
 - **twitter**: 0 fetched → 0 matched
 - **linkedin_groups**: 0 fetched → 0 matched
 - **angellist**: 0 fetched → 0 matched
-- **ats**: 67/67 boards read, 0 newly dead, 4 known-dead skipped, 0 errors, 1 workday sites, 269 title-matched postings; 71 companies tracked → 0 matched
+- **ats**: 67/70 boards read, 3 newly dead, 4 known-dead skipped, 0 errors, 1 workday sites, 266 title-matched postings; 71 companies tracked → 0 matched
