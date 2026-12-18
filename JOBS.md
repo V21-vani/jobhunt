@@ -1,17 +1,105 @@
 # Fresh remote & paid internships / jobs
 
-_Updated 2026-12-18 02:59 UTC · 511 active · 1 new this run · 3413 raw listings scanned_
+_Updated 2026-12-18 11:43 UTC · 528 active · 45 new this run · 3438 raw listings scanned_
 
 ## New this run
 
 | Role | Company | Location | Pay (paid?) | Source | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Solar Rooftop GTE | TechB Energy | MH, India | 13000.0-35000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=5aaa3d9f358dbc52) |
+| WordPress Development | Coremacasia Technologies Actively hiring | Work from home | ₹ 1,500 - 2,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-wordpress-development-internship-at-coremacasia-technologies1797588147) |
+| Client Success & Retention Rockstar | Vedron.ai Actively hiring | Work from home | ₹ 10,000 - 50,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-client-success-retention-rockstar-internship-at-vedronai1797586888) |
+| Electronics Engineering | AKS Tech Actively hiring | Work from home | ₹ 25,000 - 32,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-electronics-engineering-internship-at-aks-tech1797581628) |
+| Cloud Computing | AKS Tech Actively hiring | Work from home | ₹ 25,000 - 27,500 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-cloud-computing-internship-at-aks-tech1797580330) |
+| Campus Leader | AKS Tech Actively hiring | Work from home | ₹ 3,000 - 22,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-campus-leader-internship-at-aks-tech1797579852) |
+| Course Developer (Mastering Angular From Basics To Advanced Development) | SelfCode Academy Actively hiring | Work from home | ₹ 10,000 - 20,000 lump sum (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-course-developer-mastering-angular-from-basics-to-advanced-development-internship-at-selfcode-academy1797566695) |
+| Course Developer (Java Collections Framework) | SelfCode Academy Actively hiring | Work from home | ₹ 10,000 - 20,000 lump sum (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-course-developer-java-collections-framework-internship-at-selfcode-academy1797566825) |
+| Web Development | AKS Tech Actively hiring | Work from home | ₹ 25,000 - 30,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-web-development-internship-at-aks-tech1797580158) |
+| Web Development | TheVelocityStackBox | Work from home | ₹ 5,000 - 8,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-web-development-internship-at-thevelocitystackbox1797587989) |
+| Cyber Security | Qubixo Actively hiring | Work from home | ₹ 12,000 - 24,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-cyber-security-internship-at-qubixo1797574577) |
+| Python Development | Qubixo Actively hiring | Work from home | ₹ 12,000 - 24,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-python-development-internship-at-qubixo1797569964) |
+| Web Development | Qubixo Actively hiring | Work from home | ₹ 12,000 - 24,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-web-development-internship-at-qubixo1797569868) |
+| Java Development | Qubixo Actively hiring | Work from home | ₹ 12,000 - 25,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-java-development-internship-at-qubixo1797569803) |
+| Data Science | AKS Tech Actively hiring | Work from home | ₹ 25,000 - 30,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-data-science-internship-at-aks-tech1797580421) |
+| AI/ML | AKS Tech Actively hiring | Work from home | ₹ 25,000 - 30,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-aks-tech1797580404) |
+| Machine Learning | Qubixo Actively hiring | Work from home | ₹ 12,000 - 24,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-qubixo1797569847) |
+| Data Analytics | Qubixo Actively hiring | Work from home | ₹ 12,000 - 25,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-data-analytics-internship-at-qubixo1797569824) |
+| Software Development Engineer Intern | AvenuesAI | Bengaluru, India | 30000.0-30000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-software-development-engineer-intern-avenuesai-bengaluru-0-to-1-years-181226011243) |
+| Electronics Intern | The Innovation Story | Ahmedabad(Bodakdev), India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-electronics-intern-the-innovation-story-ahmedabad-0-to-1-years-181226023691) |
+| Data Management & Compliance Intern | Nexgen Insights Bangalore | India | 10000.0-10000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-data-management-compliance-intern-nexgen-insights-bangalore-bengaluru-0-to-1-years-181226020581) |
+| Production Engineer Intern | Integral Component Manufacturers | Chennai, India | 12000.0-12000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-production-engineer-intern-integral-component-manufacturers-chennai-0-to-1-years-181226018201) |
+| Intern - People Technology & Analytics | BCD Travel | India | 30000.0-30000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-intern-people-technology-analytics-bcd-travel-bengaluru-0-to-1-years-181226017259) |
+| Junior AI Developer - Remoto | knowmad mood | Spain | 17000-19000 EUR (yes) | Himalayas | 2026-12-18 | [Apply](https://himalayas.app/companies/buzzmn/jobs/junior-ai-developer-remoto?utm_source=api) |
+| AI/ML Intern | Colab Cloud Platforms Limited | MH, India | 10000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=c890c618671ffc2b) |
+| AI Engineer Intern | SolvusAI Technologies Private Limited | Remote, India | 8000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=949c63b33cc26e2b) |
+| AI/ML Intern | AI Worksforce Intelligence Pvt. Ltd. | RJ, India | 5000.0-15000.0 INR/yearly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=9f2a1bebdce235c4) |
+| AI Automation Intern | Astha Technology Solution Pvt Ltd | GJ, India | 2000.0-3000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=85832e23e61e5d70) |
+| AI/ML Intern | Jaipur Rental | RJ, India | 5000.0-15000.0 INR/yearly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=c93bf0b060b33a86) |
+| Python Developer Intern - Faridabad | DGTLmart | HR, India | 5000.0-6000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=cc4505234336b723) |
+| Full Stack Developer Intern / Fresher | Teemers Global | HR, India | 5000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=e7c3ea2d7a66aae8) |
+| HR Intern | Allo Innoware | Remote, India | 8000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=2270a062a9aca59a) |
+| JavaScript Developer Intern | Miracuves | Remote, India | 6000.0-6000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=e258e5d76f5de0b8) |
+| Content Writer & Strategist Intern | Repair it | Remote, India | 3000.0-5000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=ae399a31cc7ea87a) |
+| Market Research Intern (Secondary Research) | UrbanRoof Private Limited | MH, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=d8f9e7fa30cfa66e) |
+| Software Testing Intern | Techbench Technology | KA, India | 8000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=b225558f83286f12) |
+| Quality Analyst Intern | AxCrypt | KA, India | 2000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=ae5b9016f9ad0861) |
+| SOFTWARE TESTING - 2026/2027 Freshers | REIZEND PRIVATE LIMITED | KL, India | 400000.0-600000.0 INR/yearly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=533d9ff2bb1c1bf1) |
+| Software Test Engineer (Fresher) | Thinkfactory Tech Pvt LTd | TN, India | 20000.0-21000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=87690fd327e9d159) |
+| System Engineering Intern | Tanla Platforms | Mumbai, India | 300000.0-300000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-system-engineering-intern-tanla-platforms-mumbai-0-to-0-years-181226026215) |
+| Diploma Mechanical Engineer-Fresher | Shavish Group | Pune(Hadapsar), India | 200000.0-300000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-diploma-mechanical-engineer-fresher-shavish-group-pune-0-to-4-years-181226025591) |
+| Graduate Mechanical Trainee Engineer | Smart tech | GJ, India | 25000.0-35000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=5550fd6942379ec0) |
+| GET (Graduate Engineer Trainee) | Global Exporteck India Pvt Ltd | GJ, India | 15000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=319513d97e2133cb) |
+| Diploma Engineer Trainee/Diploma Trainee | Blossoms HR Solutions | Pune(Ranjangaon), India | 275000.0-300000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-diploma-engineer-trainee-diploma-trainee-blossoms-hr-solutions-pune-0-to-1-years-181226025973) |
+| AI-First Software Engineer | superkreatives | Remote, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=f70147f0d9bc81bb) |
+| Software Engineer Trainee | Edunext Technologies Pvt. Ltd. | UP, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=9ca7fb79490ed858) |
 
 ## All active (newest first)
 
 | Role | Company | Location | Pay (paid?) | Source | Posted | Apply |
 |---|---|---|---|---|---|---|
+| WordPress Development | Coremacasia Technologies Actively hiring | Work from home | ₹ 1,500 - 2,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-wordpress-development-internship-at-coremacasia-technologies1797588147) |
+| Client Success & Retention Rockstar | Vedron.ai Actively hiring | Work from home | ₹ 10,000 - 50,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-client-success-retention-rockstar-internship-at-vedronai1797586888) |
+| Electronics Engineering | AKS Tech Actively hiring | Work from home | ₹ 25,000 - 32,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-electronics-engineering-internship-at-aks-tech1797581628) |
+| Cloud Computing | AKS Tech Actively hiring | Work from home | ₹ 25,000 - 27,500 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-cloud-computing-internship-at-aks-tech1797580330) |
+| Campus Leader | AKS Tech Actively hiring | Work from home | ₹ 3,000 - 22,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-campus-leader-internship-at-aks-tech1797579852) |
+| Course Developer (Mastering Angular From Basics To Advanced Development) | SelfCode Academy Actively hiring | Work from home | ₹ 10,000 - 20,000 lump sum (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-course-developer-mastering-angular-from-basics-to-advanced-development-internship-at-selfcode-academy1797566695) |
+| Course Developer (Java Collections Framework) | SelfCode Academy Actively hiring | Work from home | ₹ 10,000 - 20,000 lump sum (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-course-developer-java-collections-framework-internship-at-selfcode-academy1797566825) |
+| Web Development | AKS Tech Actively hiring | Work from home | ₹ 25,000 - 30,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-web-development-internship-at-aks-tech1797580158) |
+| Web Development | TheVelocityStackBox | Work from home | ₹ 5,000 - 8,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-web-development-internship-at-thevelocitystackbox1797587989) |
+| Cyber Security | Qubixo Actively hiring | Work from home | ₹ 12,000 - 24,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-cyber-security-internship-at-qubixo1797574577) |
+| Python Development | Qubixo Actively hiring | Work from home | ₹ 12,000 - 24,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-python-development-internship-at-qubixo1797569964) |
+| Web Development | Qubixo Actively hiring | Work from home | ₹ 12,000 - 24,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-web-development-internship-at-qubixo1797569868) |
+| Java Development | Qubixo Actively hiring | Work from home | ₹ 12,000 - 25,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-java-development-internship-at-qubixo1797569803) |
+| Data Science | AKS Tech Actively hiring | Work from home | ₹ 25,000 - 30,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-data-science-internship-at-aks-tech1797580421) |
+| AI/ML | AKS Tech Actively hiring | Work from home | ₹ 25,000 - 30,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-ai-ml-internship-at-aks-tech1797580404) |
+| Machine Learning | Qubixo Actively hiring | Work from home | ₹ 12,000 - 24,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-qubixo1797569847) |
+| Data Analytics | Qubixo Actively hiring | Work from home | ₹ 12,000 - 25,000 /month (yes) | Internshala | 2026-12-18 | [Apply](https://internshala.com/internship/detail/work-from-home-data-analytics-internship-at-qubixo1797569824) |
+| Software Development Engineer Intern | AvenuesAI | Bengaluru, India | 30000.0-30000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-software-development-engineer-intern-avenuesai-bengaluru-0-to-1-years-181226011243) |
+| Electronics Intern | The Innovation Story | Ahmedabad(Bodakdev), India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-electronics-intern-the-innovation-story-ahmedabad-0-to-1-years-181226023691) |
+| Data Management & Compliance Intern | Nexgen Insights Bangalore | India | 10000.0-10000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-data-management-compliance-intern-nexgen-insights-bangalore-bengaluru-0-to-1-years-181226020581) |
+| Production Engineer Intern | Integral Component Manufacturers | Chennai, India | 12000.0-12000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-production-engineer-intern-integral-component-manufacturers-chennai-0-to-1-years-181226018201) |
+| Intern - People Technology & Analytics | BCD Travel | India | 30000.0-30000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-intern-people-technology-analytics-bcd-travel-bengaluru-0-to-1-years-181226017259) |
+| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-18 | [Apply](https://www.fresheroffcampus.com/eaton-off-campus-hiring-fresher/) |
+| Junior AI Developer - Remoto | knowmad mood | Spain | 17000-19000 EUR (yes) | Himalayas | 2026-12-18 | [Apply](https://himalayas.app/companies/buzzmn/jobs/junior-ai-developer-remoto?utm_source=api) |
+| AI/ML Intern | Colab Cloud Platforms Limited | MH, India | 10000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=c890c618671ffc2b) |
+| AI Engineer Intern | SolvusAI Technologies Private Limited | Remote, India | 8000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=949c63b33cc26e2b) |
+| AI/ML Intern | AI Worksforce Intelligence Pvt. Ltd. | RJ, India | 5000.0-15000.0 INR/yearly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=9f2a1bebdce235c4) |
+| AI Automation Intern | Astha Technology Solution Pvt Ltd | GJ, India | 2000.0-3000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=85832e23e61e5d70) |
+| AI/ML Intern | Jaipur Rental | RJ, India | 5000.0-15000.0 INR/yearly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=c93bf0b060b33a86) |
+| Python Developer Intern - Faridabad | DGTLmart | HR, India | 5000.0-6000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=cc4505234336b723) |
+| Full Stack Developer Intern / Fresher | Teemers Global | HR, India | 5000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=e7c3ea2d7a66aae8) |
+| HR Intern | Allo Innoware | Remote, India | 8000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=2270a062a9aca59a) |
+| JavaScript Developer Intern | Miracuves | Remote, India | 6000.0-6000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=e258e5d76f5de0b8) |
+| Content Writer & Strategist Intern | Repair it | Remote, India | 3000.0-5000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=ae399a31cc7ea87a) |
+| Market Research Intern (Secondary Research) | UrbanRoof Private Limited | MH, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=d8f9e7fa30cfa66e) |
+| Software Testing Intern | Techbench Technology | KA, India | 8000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=b225558f83286f12) |
+| Quality Analyst Intern | AxCrypt | KA, India | 2000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=ae5b9016f9ad0861) |
+| SOFTWARE TESTING - 2026/2027 Freshers | REIZEND PRIVATE LIMITED | KL, India | 400000.0-600000.0 INR/yearly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=533d9ff2bb1c1bf1) |
+| Software Test Engineer (Fresher) | Thinkfactory Tech Pvt LTd | TN, India | 20000.0-21000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=87690fd327e9d159) |
+| System Engineering Intern | Tanla Platforms | Mumbai, India | 300000.0-300000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-system-engineering-intern-tanla-platforms-mumbai-0-to-0-years-181226026215) |
+| Diploma Mechanical Engineer-Fresher | Shavish Group | Pune(Hadapsar), India | 200000.0-300000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-diploma-mechanical-engineer-fresher-shavish-group-pune-0-to-4-years-181226025591) |
+| Graduate Mechanical Trainee Engineer | Smart tech | GJ, India | 25000.0-35000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=5550fd6942379ec0) |
+| GET (Graduate Engineer Trainee) | Global Exporteck India Pvt Ltd | GJ, India | 15000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=319513d97e2133cb) |
+| Diploma Engineer Trainee/Diploma Trainee | Blossoms HR Solutions | Pune(Ranjangaon), India | 275000.0-300000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-18 | [Apply](https://www.naukri.com/job-listings-diploma-engineer-trainee-diploma-trainee-blossoms-hr-solutions-pune-0-to-1-years-181226025973) |
 | Full Stack Development | Busigrow | Work from home | ₹ 3,001 - 5,001 /month (yes) | Internshala | 2026-12-17 | [Apply](https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-busigrow1797519712) |
 | Mobile App Testing | NTM Labs | Work from home | ₹ 1,000 - 1,500 /month (yes) | Internshala | 2026-12-17 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-mobile-app-testing-internship-at-ntm-labs1797513389) |
 | Marketing and Research Intern | Sunstone Education | Ghaziabad, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-17 | [Apply](https://www.naukri.com/job-listings-marketing-and-research-intern-sunstone-education-ghaziabad-0-to-1-years-171226033424) |
@@ -71,14 +159,17 @@ _Updated 2026-12-18 02:59 UTC · 511 active · 1 new this run · 3413 raw listin
 | Graduate Trainee Engineer | The Language Bureau | MH, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=d18d690e1ed15431) |
 | NATS Trainee - B. Tech Fresher | Greysim Learning Foundation | MH, India | 18000.0-22000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=9ebd8f9f29f0088b) |
 | Solar Rooftop GTE | TechB Energy | MH, India | 13000.0-35000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=5aaa3d9f358dbc52) |
+| AI-First Software Engineer | superkreatives | Remote, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=f70147f0d9bc81bb) |
+| Software Engineer Trainee | Edunext Technologies Pvt. Ltd. | UP, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=9ca7fb79490ed858) |
 | AI Engineer Internship | Prexora Media | - | - (yes) | Unstop | 2026-12-16 | [Apply](https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608) |
 | Data Science Trainee - Python & ML Training | Nucot | Bengaluru, India | 49999.0-49999.0 INR/monthly (yes) | jobspy/naukri | 2026-12-16 | [Apply](https://www.naukri.com/job-listings-data-science-trainee-python-ml-training-nucot-bengaluru-0-to-1-years-161226501470) |
 | Amazon Is Hiring For System Development Engineer I, Transportation Financial System |  | - | - (yes) | Telegram/internfreak | 2026-12-16 | [Apply](https://atoz.amazon/en-us/jobs/job/10628226) |
 | 🚀 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-16 | [Apply](https://www.fresheroffcampus.com/tata-communications-hiring-system-engineering-fresher-4-years/) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-12-16 | [Apply](https://freshershunt.in/infosys-off-campus-drive-2027/) |
+| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-16 | [Apply](http://B.Tech/) |
 | Data Engineer I | thyssenkrupp Materials NA | United States | 93000-103000 USD (yes) | Himalayas | 2026-12-16 | [Apply](https://himalayas.app/companies/thyssenkrupp-materials-na/jobs/data-engineer-i?utm_source=api) |
 | Siemens Off Campus Hiring Freshers For Jr Application Services Engineer |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-16 | [Apply](https://www.fresheroffcampus.com/siemens-off-campus/) |
-| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-16 | [Apply](https://www.fresheroffcampus.com/motorola-solutions-recruitment/) |
+| 👨‍💻 |  | - | - (yes) | Telegram/internshipupdatesfreshers | 2026-12-16 | [Apply](https://www.fresheroffcampus.com/motorola-solutions-recruitment/) |
 | Motorola Solutions Recruitment / Oracle Incentive Compensation Trainee @ Bangalore |  | - | - (yes) | Telegram/freshersjobs24 | 2026-12-16 | [Apply](https://tinyurl.com/2dzuxvnm) |
 | Web Development | CortX Digital Actively hiring | Work from home | ₹ 13,000 - 21,000 /month (yes) | Internshala | 2026-12-16 | [Apply](https://internshala.com/internship/detail/work-from-home-web-development-internship-at-cortx-digital1797406812) |
 | Data Analytics | AKS Tech Actively hiring | Work from home | ₹ 26,000 - 27,500 /month (yes) | Internshala | 2026-12-16 | [Apply](https://internshala.com/internship/detail/work-from-home-data-analytics-internship-at-aks-tech1797404684) |
@@ -230,7 +321,6 @@ _Updated 2026-12-18 02:59 UTC · 511 active · 1 new this run · 3413 raw listin
 | Full Stack Web Developer Intern | softsolution | KL, India | 3000.0-5000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-14 | [Apply](https://in.indeed.com/viewjob?jk=cb09c7eec31b8956) |
 | Digital Marketing Intern | Purple Pelican LLP | MH, India | 8000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-14 | [Apply](https://in.indeed.com/viewjob?jk=e810b4b8cc09172c) |
 | AI Coding Intern | enpower | MH, India | 8000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-14 | [Apply](https://in.indeed.com/viewjob?jk=3b85a83f67999399) |
-| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-13 | [Apply](http://B.Tech/) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-12-13 | [Apply](https://freshershunt.in/ntt-data-off-campus-drive-2027/) |
 | 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-13 | [Apply](https://www.fresheroffcampus.com/bank-of-america-off-campus-fresher/) |
 | Data Entry | Fitness 2020 Actively hiring | Work from home | ₹ 18,000 lump sum (yes) | Internshala | 2026-12-13 | [Apply](https://internshala.com/internship/detail/work-from-home-data-entry-internship-at-fitness-20201797141969) |
@@ -314,13 +404,7 @@ _Updated 2026-12-18 02:59 UTC · 511 active · 1 new this run · 3413 raw listin
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-12-11 | [Apply](https://freshershunt.in/lt-off-campus-drive-2027/) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-12-11 | [Apply](https://freshershunt.in/globallogic-work-from-home-jobs-2027/) |
 | 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-12-11 | [Apply](https://freshershunt.in/siemens-off-campus-drive-2027/) |
-| Drone Technology | Drone Sarthi Private Limited | Work from home | ₹ 2,000 - 5,000 /month (yes) | Internshala | 2026-12-11 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-drone-technology-internship-at-drone-sarthi-private-limited1796905325) |
 | Flutter Development | Meru Technosoft Private Limited Actively hiring | Work from home | ₹ 4,999 - 5,000 /month (yes) | Internshala | 2026-12-11 | [Apply](https://internshala.com/internship/detail/work-from-home-flutter-development-internship-at-meru-technosoft-private-limited1796902928) |
-| Data Science | Reducate.ai Actively hiring | Work from home | ₹ 10,000 /month (yes) | Internshala | 2026-12-11 | [Apply](https://internshala.com/internship/detail/work-from-home-data-science-internship-at-reducateai1796905271) |
-| Sales Internship | Deeperclicks | - | - (yes) | Unstop | 2026-12-11 | [Apply](https://unstop.com/internships/sales-internship-deeperclicks-1855040) |
-| Sales Internship | Bridgeye | - | - (yes) | Unstop | 2026-12-11 | [Apply](https://unstop.com/internships/sales-internship-bridgeye-1854781) |
-| Market Research Intern | Paperchase Accountancy | Ahmedabad, India | 35000.0-35000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-11 | [Apply](https://www.naukri.com/job-listings-market-research-intern-paperchase-accountancy-ahmedabad-0-to-1-years-101226036693) |
-| Walk-in // Opening For Fresher -Mechanical/Electrical/Instrumentation | FOX Solutions | Hyderabad(KPHB), India | 200000.0-250000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-11 | [Apply](https://www.naukri.com/job-listings-opening-for-fresher-mechanical-electrical-instrumentation-fox-solutions-hyderabad-0-to-1-years-111226011186) |
 | GET (Graduate Engineer Trainee) | CN Water Systems Pvt Ltd | MH, India | 16000.0-17000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-11 | [Apply](https://in.indeed.com/viewjob?jk=ad23157d474f1e59) |
 | AI/ML Intern | Webcoir IT Solutions Pvt Ltd | UP, India | 8000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-11 | [Apply](https://in.indeed.com/viewjob?jk=89dd4fa92b451c66) |
 | Student Internship | Kramah Software India Pvt Ltd | KA, India | 10000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-11 | [Apply](https://in.indeed.com/viewjob?jk=dce3b6854d4c47cc) |
@@ -358,9 +442,7 @@ _Updated 2026-12-18 02:59 UTC · 511 active · 1 new this run · 3413 raw listin
 | Assistant Architect | Acelab India | MP, India | 25000.0-36000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-11 | [Apply](https://in.indeed.com/viewjob?jk=99d07d6a17a66528) |
 | Hackathon Co-Organizer | Conscious Humanity Network Foundation Actively hiring | Work from home | ₹ 3,000 - 12,000 /month (yes) | Internshala | 2026-12-10 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-hackathon-co-organizer-internship-at-conscious-humanity-network-foundation1796877205) |
 | Part Time Consultant | Conscious Humanity Network Foundation Actively hiring | Work from home | ₹ 5,000 - 32,000 /month (yes) | Internshala | 2026-12-10 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-part-time-consultant-internship-at-conscious-humanity-network-foundation1796877773) |
-| Startup Enthusiast | Conscious Humanity Network Foundation Actively hiring | Work from home | ₹ 3,000 - 24,000 /month (yes) | Internshala | 2026-12-10 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-startup-enthusiast-internship-at-conscious-humanity-network-foundation1796877861) |
 | Unity Developer | QuadB Tech Actively hiring | Work from home | ₹ 5,000 - 5,001 /month (yes) | Internshala | 2026-12-10 | [Apply](https://internshala.com/internship/detail/work-from-home-unity-developer-internship-at-quadb-tech1796878707) |
-| Mobile App Development | Conscious Humanity Network Foundation Actively hiring | Work from home | ₹ 3,000 - 15,000 /month (yes) | Internshala | 2026-12-10 | [Apply](https://internshala.com/internship/detail/work-from-home-mobile-app-development-internship-at-conscious-humanity-network-foundation1796849793) |
 | Quality Assurance Tester Intern | Toposel Actively hiring | Work from home | ₹ 6,000 - 8,000 /month (yes) | Internshala | 2026-12-10 | [Apply](https://internshala.com/internship/detail/work-from-home-quality-assurance-tester-intern-internship-at-toposel1796880567) |
 | Java Development | Evolvra Actively hiring | Work from home | ₹ 10,000 - 21,000 /month (yes) | Internshala | 2026-12-10 | [Apply](https://internshala.com/internship/detail/work-from-home-java-development-internship-at-evolvra1796878930) |
 | Python Development | Evolvra Actively hiring | Work from home | ₹ 12,000 - 25,000 /month (yes) | Internshala | 2026-12-10 | [Apply](https://internshala.com/internship/detail/work-from-home-python-development-internship-at-evolvra1796878743) |
@@ -373,62 +455,24 @@ _Updated 2026-12-18 02:59 UTC · 511 active · 1 new this run · 3413 raw listin
 | Graduate Engineering trainee | Iigm | Bengaluru, India | 18000.0-18000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-10 | [Apply](https://www.naukri.com/job-listings-graduate-engineering-trainee-iigm-bengaluru-0-to-1-years-101226020627) |
 | Devops Engineer Intern | Unbxd | Bengaluru, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-10 | [Apply](https://www.naukri.com/job-listings-devops-engineer-intern-unbxd-bengaluru-0-to-1-years-101226013203) |
 | Graduate Engineer Trainee | JCBL Group | Dera Bassi, India | 18000.0-18000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-10 | [Apply](https://www.naukri.com/job-listings-graduate-engineer-trainee-jcbl-group-dera-bassi-0-to-1-years-091226025113) |
-| 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-12-10 | [Apply](https://kickcharm.com/cognizant-recruitment-hiring-for-fresher/) |
-| 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-12-10 | [Apply](https://freshershunt.in/ibm-associate-system-engineer-2027/) |
 | 💼 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-10 | [Apply](https://www.fresheroffcampus.com/wipro-off-campus-hiring-fresher-2/) |
-| QA Tester Intern - Mobile App | Naayom Tech Private Limited | HR, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=34c035402a8f0bb8) |
-| Software Developer Intern | Raak Sapphire Private LTD. | KA, India | 10000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=b2234e820be0db22) |
-| Full Stack Developer Intern | SAVEMOM PRIVATE LIMITED | TN, India | 6000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=3f711c035c64c0d4) |
-| Python Intern | ABZON IT SOLUTIONS | TN, India | 7000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=93cb31e718c673d2) |
-| support engineer (freshers) | cnv ai labs inc | MH, India | 12000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=a735447c89406706) |
-| Graduate Engineering Trainee (GET) | UM AUTOCOMP | UL, India | 11700.0-19000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=71f64b5136f1d4bd) |
-| Electronic R&D Engineer Intern | LPIT Software Solutions Pvt Ltd(OPC) | UP, India | 8000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=89cc3c34945c9167) |
-| Purchase Intern – Fresher | Meine Kuche | MH, India | 15000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=468bbb6169657874) |
-| Software Tester Intern | Floss Beauty | MH, India | 10000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=9b57a036ccee61ff) |
-| Software QA Tester Intern | ICore software technologies | TN, India | 4000.0-5000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=6e85d37b61261186) |
-| IT Technical Support Engineer | CNV Labs India Pvt. Ltd | Remote, India | 10000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=bdc144755f6c5a6c) |
-| Civil GET (Graduate Engineer Trainee) | Blueberry Infratech Pvt. Ltd. | TS, India | 10000.0-21000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=a71ae12931c547b4) |
-| Management Trainee - Operations | Brandola | MH, India | 20000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=d26848f0842d63f7) |
-| AI & ML Intern | WEINTERN PRIVATE LIMITED | MH, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=0033232ac5e149c1) |
-| AI Agent Developer Intern (Python) | Tech Tomorrow | Remote, India | 7000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=6bd2ce5d1f15204f) |
-| Support Engineer (Fresher) | cnv ai labs inc | GJ, India | 12000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-10 | [Apply](https://in.indeed.com/viewjob?jk=cbf61be8fe5c1bb6) |
-| Strategy Backtesting | ALPHANUMERIQ - FZCO Actively hiring | Work from home | ₹ 19,000 - 20,000 /month (yes) | Internshala | 2026-12-09 | [Apply](https://internshala.com/internship/detail/work-from-home-strategy-backtesting-internship-at-alphanumeriq-fzco1796790952) |
-| Web Development | Kidsneuron Actively hiring | Work from home | ₹ 12,000 - 19,000 /month (yes) | Internshala | 2026-12-09 | [Apply](https://internshala.com/internship/detail/work-from-home-web-development-internship-at-kidsneuron1796792572) |
-| Python Development | Kidsneuron Actively hiring | Work from home | ₹ 10,000 - 20,000 /month (yes) | Internshala | 2026-12-09 | [Apply](https://internshala.com/internship/detail/work-from-home-python-development-internship-at-kidsneuron1796792548) |
-| Cyber Security | Evolvra Actively hiring | Work from home | ₹ 9,500 - 20,000 /month (yes) | Internshala | 2026-12-09 | [Apply](https://internshala.com/internship/detail/work-from-home-cyber-security-internship-at-evolvra1796792409) |
-| Machine Learning | Kidsneuron Actively hiring | Work from home | ₹ 12,000 - 19,000 /month (yes) | Internshala | 2026-12-09 | [Apply](https://internshala.com/internship/detail/work-from-home-machine-learning-internship-at-kidsneuron1796792617) |
-| Odia Language Project | Atharv Consulting Actively hiring | Work from home | ₹ 10,000 - 15,000 /month (yes) | Internshala | 2026-12-09 | [Apply](https://internshala.com/internship/detail/work-from-home-odia-language-project-internship-at-atharv-consulting1796822099) |
-| Rolls Royce Is Hiring For Intern- Data Analytics |  | - | - (yes) | Telegram/internfreak | 2026-12-09 | [Apply](https://rollsroyce.wd3.myworkdayjobs.com/de-DE/Intern_Graduate/job/Intern--Data-Analytics_JR6164418) |
-| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-09 | [Apply](https://www.fresheroffcampus.com/oceaneering-off-campus/) |
-| Mobile App Development | Dhawale Learning Ventures Private Limited Actively hiring | Work from home | ₹ 23,000 - 33,000 /month (yes) | Internshala | 2026-12-09 | [Apply](https://internshala.com/internship/detail/work-from-home-mobile-app-development-internship-at-dhawale-learning-ventures-private-limited1796759792) |
-| 🚀 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-09 | [Apply](https://www.fresheroffcampus.com/citi-off-campus-hiring-fresher-4/) |
-| Full Stack Developer Intern | Predigle | TN, India | 384000.0-1650000.0 INR/yearly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=62149279dfeca3a2) |
-| Software Tester Intern | Bootcoding Pvt. LTD. | MH, India | 5000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=70d70ff0c34ad93e) |
-| AI/ML Intern | Toadster Technologies | UP, India | 8000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=9da60ae163891f6b) |
-| AI Specialist Intern | Hager Stone International | UP, India | 10000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=fc2ba6e906f92c30) |
-| AI/ML Intern | Bootcoding Pvt. LTD. | MH, India | 5000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=9efe363ee69c2965) |
-| Paid internship - Machine Learning and Programming | Mente Consultancies | New Delhi, Delhi, India | - (yes) | jobspy/linkedin | 2026-12-09 | [Apply](https://www.linkedin.com/jobs/view/4499314540) |
-| Software Developer Intern | WayBic Tech | TN, India | 10000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=b97233cb1c910f6f) |
-| HR Intern | Allo Innoware | Remote, India | 8000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=7090497d148964f9) |
-| Counselling Intern | Newton School of Technology | KA, India | 15000.0-18000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=36b8b9289b31a435) |
-| Football Performance Analyst Intern Role | StepOut | Remote, India | 10000.0-120000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-09 | [Apply](https://in.indeed.com/viewjob?jk=573b7c383f6dfce7) |
 
 ## Source health
 
 - **amazon**: 70 fetched → 0 matched
-- **remotive**: 60 fetched → 0 matched
+- **remotive**: 65 fetched → 0 matched
 - **remoteok**: 100 fetched → 0 matched
 - **weworkremotely**: 125 fetched → 0 matched
-- **himalayas**: 100 fetched → 0 matched
+- **himalayas**: 100 fetched → 1 matched
 - **arbeitnow**: 900 fetched → 0 matched
-- **jobicy**: 126 fetched → 2 matched
+- **jobicy**: 125 fetched → 2 matched
 - **hn_whoishiring**: 397 fetched → 0 matched
 - **reddit**: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/forhire/new/.rss) → 0 matched
-- **telegram**: 100 fetched → 21 matched
-- **internshala**: 509 fetched → 38 matched
+- **telegram**: 100 fetched → 16 matched
+- **internshala**: 509 fetched → 36 matched
 - **unstop**: FAILED (HTTPError: 403 Client Error: Forbidden for url: https://unstop.com/api/public/opportunity/s) → 0 matched
 - **yc**: 36 fetched → 0 matched
-- **jobspy**: 624 fetched → 92 matched
+- **jobspy**: 645 fetched → 122 matched
 - **rss**: 0 fetched → 0 matched
 - **interndoor**: 0 fetched → 0 matched
 - **wellfound**: 0 fetched → 0 matched
@@ -436,4 +480,4 @@ _Updated 2026-12-18 02:59 UTC · 511 active · 1 new this run · 3413 raw listin
 - **twitter**: 0 fetched → 0 matched
 - **linkedin_groups**: 0 fetched → 0 matched
 - **angellist**: 0 fetched → 0 matched
-- **ats**: 67/70 boards read, 3 newly dead, 4 known-dead skipped, 0 errors, 1 workday sites, 266 title-matched postings; 71 companies tracked → 0 matched
+- **ats**: 67/67 boards read, 0 newly dead, 4 known-dead skipped, 0 errors, 1 workday sites, 266 title-matched postings; 71 companies tracked → 0 matched
