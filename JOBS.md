@@ -1,33 +1,23 @@
 # Fresh remote & paid internships / jobs
 
-_Updated 2026-12-21 23:53 UTC · 524 active · 17 new this run · 3387 raw listings scanned_
+_Updated 2026-12-22 04:41 UTC · 528 active · 4 new this run · 3356 raw listings scanned_
 
 ## New this run
 
 | Role | Company | Location | Pay (paid?) | Source | Posted | Apply |
 |---|---|---|---|---|---|---|
-| JPMorganChase Is Hiring For Data Scientist Associate |  | - | - (yes) | Telegram/internfreak | 2026-12-21 | [Apply](https://tinyurl.com/3ex3p9ac) |
-| 👨‍💼 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-21 | [Apply](https://www.fresheroffcampus.com/qualcomm-off-campus-drive/) |
-| Sales and Marketing Intern | Averoft | Remote, India | 25000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=f49d09112cd1cf5c) |
-| MERN Stack Developer Intern | BYTESKILLS Technologies Private Limited | AP, India | 10000.0-12500.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=edfdbdd813f2c5a5) |
-| Social Media Marketing Intern | worldwide facility management services | DL, India | 6000.0-9000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=6fe0feca763b1dbb) |
-| SEO Intern | SocioSquares | Remote, India | 8000.0-8000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=59900e1421ed169a) |
-| Sales Intern | Inprosence Private Limited | DL, India | 5000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=1522afb3fa76ca80) |
-| Social Media Intern | cnv ai labs inc | Remote, India | 10000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=b71c6566c8a0f092) |
-| Blliy AI Product Enablement Intern | WOLK Inc. | Remote, India | 5000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=e0b5c7cb450dab2f) |
-| Elecronics Intern | Ramja Genosensor | DL, India | 5000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=6bccb982da6810ce) |
-| Academic Interviewer Intern (Remote) | Newton School of Technology | Remote, India | 20000.0-23000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=93ec6750f298b52c) |
-| Software Customer Support Engineer | Righresourcegroup | MH, India | 15000.0-30000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=5fa302ea58f3ecd9) |
-| Hiring Software Engineers - Fresher & Experienced Both | Independent Recruitment Consultant (freelancer) | Hyderabad, Chennai, Bengaluru, India | 300000.0-800000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-21 | [Apply](https://www.naukri.com/job-listings-hiring-software-engineers-fresher-experienced-both-independent-recruitment-consultant-freelancer-hyderabad-chennai-bengaluru-0-to-5-years-110323003865) |
-| Graduate Engineer Trainee (CAD/CAE Design Engineer) | e-MUG Engineering Services | Hyderabad, India | 175000.0-250000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-21 | [Apply](https://www.naukri.com/job-listings-graduate-engineer-trainee-cad-cae-design-engineer-e-mug-engineering-services-hyderabad-0-to-1-years-211226026034) |
-| Social Media Intern | Mad Influence | UP, India | 9000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=d7f508acf88a14e7) |
-| Electrical Engineer intern (AUTO CAD ) | Aartech Solonics Limited | MP, India | 5000.0-5000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=7ce4cf538d9b660d) |
-| Intern - Freight Electrification | World Resources Institute | DL, India | 25000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-16 | [Apply](https://in.indeed.com/viewjob?jk=7335e535316b65bd) |
+| Freshers, Software Testing Opportunity, 2026 graduate Can also apply | Creative Hands HR | Hyderabad, Chennai, Bengaluru, India | 200000.0-500000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-freshers-software-testing-opportunity-2026-graduate-can-also-apply-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-221226011130) |
+| Data Entry / Tamil Voice Process / Fresher ( mount road) | Takecare Manpower Services | Chennai(Thousand Lights +4), India | 125000.0-225000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-data-entry-tamil-voice-process-fresher-mount-road-takecare-manpower-services-chennai-0-to-1-years-221226010554) |
+| GET- Mechanical | Star Paper Mills Ltd | UP, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-22 | [Apply](https://in.indeed.com/viewjob?jk=94affaf3dc76d86b) |
+| HR Intern | WeAddo | Remote, India | 5000.0-6000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=1080b052354de542) |
 
 ## All active (newest first)
 
 | Role | Company | Location | Pay (paid?) | Source | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Freshers, Software Testing Opportunity, 2026 graduate Can also apply | Creative Hands HR | Hyderabad, Chennai, Bengaluru, India | 200000.0-500000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-freshers-software-testing-opportunity-2026-graduate-can-also-apply-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-221226011130) |
+| Data Entry / Tamil Voice Process / Fresher ( mount road) | Takecare Manpower Services | Chennai(Thousand Lights +4), India | 125000.0-225000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-data-entry-tamil-voice-process-fresher-mount-road-takecare-manpower-services-chennai-0-to-1-years-221226010554) |
+| GET- Mechanical | Star Paper Mills Ltd | UP, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-22 | [Apply](https://in.indeed.com/viewjob?jk=94affaf3dc76d86b) |
 | JPMorganChase Is Hiring For Data Scientist Associate |  | - | - (yes) | Telegram/internfreak | 2026-12-21 | [Apply](https://tinyurl.com/3ex3p9ac) |
 | 🚀 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-21 | [Apply](https://www.fresheroffcampus.com/oracle-off-campus-2/) |
 | Business Development (Sales) | Jobs Territory Actively hiring | Work from home | ₹ 10,000 - 15,000 /month (yes) | Internshala | 2026-12-21 | [Apply](https://internshala.com/internship/detail/work-from-home-business-development-sales-internship-at-jobs-territory1797856829) |
@@ -92,6 +82,7 @@ _Updated 2026-12-21 23:53 UTC · 524 active · 17 new this run · 3387 raw listi
 | Software Customer Support Engineer | Righresourcegroup | MH, India | 15000.0-30000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=5fa302ea58f3ecd9) |
 | Hiring Software Engineers - Fresher & Experienced Both | Independent Recruitment Consultant (freelancer) | Hyderabad, Chennai, Bengaluru, India | 300000.0-800000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-21 | [Apply](https://www.naukri.com/job-listings-hiring-software-engineers-fresher-experienced-both-independent-recruitment-consultant-freelancer-hyderabad-chennai-bengaluru-0-to-5-years-110323003865) |
 | Graduate Engineer Trainee (CAD/CAE Design Engineer) | e-MUG Engineering Services | Hyderabad, India | 175000.0-250000.0 INR/yearly (yes) | jobspy/naukri | 2026-12-21 | [Apply](https://www.naukri.com/job-listings-graduate-engineer-trainee-cad-cae-design-engineer-e-mug-engineering-services-hyderabad-0-to-1-years-211226026034) |
+| HR Intern | WeAddo | Remote, India | 5000.0-6000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=1080b052354de542) |
 | Sales and Marketing | Techvire | Work from home | ₹ 4,000 - 22,100 /month (yes) | Internshala | 2026-12-20 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-sales-and-marketing-internship-at-techvire1797779157) |
 | AI Content Creator / AI Video Specialist Intern (Remote) | Mintskill Hr Solution | India | 5000.0-5000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-20 | [Apply](https://www.naukri.com/job-listings-ai-content-creator-ai-video-specialist-intern-remote-mintskill-hr-solution-navi-mumbai-0-to-1-years-211226000085) |
 | Nudge Is Hiring For Software Engineering Intern |  | - | - (yes) | Telegram/internfreak | 2026-12-20 | [Apply](https://nudge.keka.com/careers/jobdetails/94987) |
@@ -424,27 +415,23 @@ _Updated 2026-12-21 23:53 UTC · 524 active · 17 new this run · 3387 raw listi
 | Graduate Trainee IT and Technology Freshers | HW & Associates | Mysuru(Rajiv Nagar), India | 5000.0-5000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-14 | [Apply](https://www.naukri.com/job-listings-graduate-trainee-it-and-technology-freshers-hw-associates-mysuru-0-to-1-years-141226026322) |
 | AI/ML Intern | Prodware Solutions | Thane, India | 5000.0-5000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-14 | [Apply](https://www.naukri.com/job-listings-ai-ml-intern-prodware-solutions-thane-0-to-1-years-141226012860) |
 | Amazon Is Hiring For SDE Intern |  | - | - (yes) | Telegram/internfreak | 2026-12-14 | [Apply](https://atoz.amazon/jobs/job/10627794) |
-| Domyn Is Hiring For AI and Engineering Research Internship |  | - | - (yes) | Telegram/internfreak | 2026-12-14 | [Apply](https://tinyurl.com/fusttynx) |
-| Data Science | Thaiyari Global Private Limited Actively hiring | Work from home | ₹ 2,000 - 15,000 /month (yes) | Internshala | 2026-12-14 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-data-science-internship-at-thaiyari-global-private-limited1797207259) |
-| Marketing | Thinkedges Private Limited | Work from home | ₹ 5,000 - 14,000 /month (yes) | Internshala | 2026-12-14 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-marketing-internship-at-thinkedges-private-limited1797163030) |
-| Backend Development | Emoolar Technology Private Limited Actively hiring | Work from home | ₹ 6,000 - 7,000 /month (yes) | Internshala | 2026-12-14 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-backend-development-internship-at-emoolar-technology-private-limited1797164926) |
 
 ## Source health
 
-- **amazon**: 72 fetched → 0 matched
+- **amazon**: 73 fetched → 0 matched
 - **remotive**: 65 fetched → 0 matched
 - **remoteok**: 99 fetched → 0 matched
 - **weworkremotely**: 125 fetched → 0 matched
 - **himalayas**: 100 fetched → 0 matched
 - **arbeitnow**: 900 fetched → 0 matched
-- **jobicy**: 113 fetched → 1 matched
+- **jobicy**: 112 fetched → 1 matched
 - **hn_whoishiring**: 395 fetched → 0 matched
 - **reddit**: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/forhire/new/.rss) → 0 matched
-- **telegram**: 100 fetched → 17 matched
+- **telegram**: 100 fetched → 14 matched
 - **internshala**: 519 fetched → 39 matched
 - **unstop**: FAILED (HTTPError: 403 Client Error: Forbidden for url: https://unstop.com/api/public/opportunity/s) → 0 matched
-- **yc**: 37 fetched → 0 matched
-- **jobspy**: 598 fetched → 112 matched
+- **yc**: 36 fetched → 0 matched
+- **jobspy**: 568 fetched → 92 matched
 - **rss**: 0 fetched → 0 matched
 - **interndoor**: 0 fetched → 0 matched
 - **wellfound**: 0 fetched → 0 matched
