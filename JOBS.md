@@ -1,26 +1,14 @@
 # Fresh remote & paid internships / jobs
 
-_Updated 2026-12-22 22:35 UTC · 545 active · 15 new this run · 3448 raw listings scanned_
+_Updated 2026-12-23 03:53 UTC · 548 active · 3 new this run · 3470 raw listings scanned_
 
 ## New this run
 
 | Role | Company | Location | Pay (paid?) | Source | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Intern Software Engineer | RoYo AI Labs Pvt Ltd | Nagpur, India | 5000.0-5000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-intern-software-engineer-royo-ai-labs-pvt-ltd-nagpur-0-to-1-years-221226023601) |
-| Data Annotation Intern | Spritle Software | Chennai, India | 8000.0-8000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-data-annotation-intern-spritle-software-chennai-0-to-1-years-221226031768) |
-| Sales Intern (AI or ML background) | Whirlpool | Gurugram(Sector 44), India | 12000.0-12000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-sales-intern-ai-or-ml-background-whirlpool-of-india-limited-gurugram-0-to-1-years-221226025391) |
-| Data Analyst Intern - Revspot.ai | Revspot | Bengaluru, India | 35000.0-35000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-data-analyst-intern-revspot-ai-revspot-bengaluru-0-to-3-years-221226504807) |
-| Mechanical Design Intern | APA Engineering | Chennai, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-mechanical-design-intern-apa-engineering-chennai-0-to-1-years-240926019479) |
-| VAPT - Application Security (Internship) | Cyraac Services | Bengaluru, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-vapt-application-security-internship-cyraac-services-bengaluru-0-to-1-years-221226031699) |
-| Mechanical Intern | Standard Units Supply (india) | Chennai, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-mechanical-intern-standard-units-supply-india-chennai-0-to-1-years-221226017765) |
-| Python Developer Internship (Non Paid) | Zapuza | India | - (yes) | jobspy/linkedin | 2026-12-22 | [Apply](https://www.linkedin.com/jobs/view/4503513113) |
-| Mobile Application Developer Intern | Mantis Tech | KL, India | 85000.0-90000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-22 | [Apply](https://in.indeed.com/viewjob?jk=eff7b24e658b3e62) |
-| Full Stack Developer Intern | Codescure Technologies Pvt. Ltd. | MP, India | 5000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-22 | [Apply](https://in.indeed.com/viewjob?jk=2799d1ddf5fc98b7) |
-| Technical Support Intern – Machine Vision & Industrial Automation | OOB (Online Retail Fashion Brand) | MH, India | 5000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-22 | [Apply](https://in.indeed.com/viewjob?jk=082fdbf80b5ad9a0) |
-| Software Engineer - Product development Trainee Program (PTP) | Greendzine Technologies | KA, India | 25000.0-40000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-22 | [Apply](https://in.indeed.com/viewjob?jk=f953b761bd0844d1) |
-| Software Tester | Young Minds Technology Solutions Pvt Ltd | AP, India | 15000.0- INR/monthly (yes) | jobspy/indeed | 2026-12-22 | [Apply](https://in.indeed.com/viewjob?jk=0fe62c5230a4f316) |
-| Trainee Detailing Engineer | Proultima Engineering Solutions | TN, India | 20000.0-21000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-22 | [Apply](https://in.indeed.com/viewjob?jk=4bbbc5d6602a09b2) |
-| Intern – Precision Agriculture | MITCON Consultancy & Engineering Services Ltd | KA, India | 10000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-16 | [Apply](https://in.indeed.com/viewjob?jk=8ee758effc92d967) |
+| UAV Assembly Engineer | Exodrone Systems | TS, India | 18787.09-30162.74 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=1f2e0f77d408f10f) |
+| Embedded developer and pcb design - intern | hexcodeplus | KL, India | 8000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=97fb37cc51cce8fe) |
+| Management Intern – AI Business Consulting & Strategy | Belsterns Technologies | TN, India | 10000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=7b837080ca7e8d62) |
 
 ## All active (newest first)
 
@@ -147,6 +135,7 @@ _Updated 2026-12-22 22:35 UTC · 545 active · 15 new this run · 3448 raw listi
 | Web Development Intern | Tour Assistance India | UP, India | 8000.0-8000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=1683d0e3ceb6cdcd) |
 | Software Development Intern (Fresher / Student) | Mobotics Technologies Pvt.Ltd | WB, India | 8000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=7b7f52fd47533080) |
 | Trainee Engineer (Electrical) | Das Offshore | MH, India | 15000.0-25000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=4ef7bbb921e4a6bd) |
+| UAV Assembly Engineer | Exodrone Systems | TS, India | 18787.09-30162.74 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=1f2e0f77d408f10f) |
 | Sales and Marketing | Techvire | Work from home | ₹ 4,000 - 22,100 /month (yes) | Internshala | 2026-12-20 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-sales-and-marketing-internship-at-techvire1797779157) |
 | AI Content Creator / AI Video Specialist Intern (Remote) | Mintskill Hr Solution | India | 5000.0-5000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-20 | [Apply](https://www.naukri.com/job-listings-ai-content-creator-ai-video-specialist-intern-remote-mintskill-hr-solution-navi-mumbai-0-to-1-years-211226000085) |
 | Nudge Is Hiring For Software Engineering Intern |  | - | - (yes) | Telegram/internfreak | 2026-12-20 | [Apply](https://nudge.keka.com/careers/jobdetails/94987) |
@@ -292,6 +281,8 @@ _Updated 2026-12-22 22:35 UTC · 545 active · 15 new this run · 3448 raw listi
 | AI Automation Intern | TellMe Digiinfotech Private Limited | MH, India | 5000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=2324613d4a3d8eb0) |
 | Embedded R&D Engineer Intern (Hardware) | BARIFLO CYBERNETICS PRIVATE LIMITED | TN, India | 10000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=c1ebbf6abc87c7da) |
 | Quality Intern | Rustagi Electronics | UP, India | 5000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=7083ac8c8b75ab0e) |
+| Embedded developer and pcb design - intern | hexcodeplus | KL, India | 8000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=97fb37cc51cce8fe) |
+| Management Intern – AI Business Consulting & Strategy | Belsterns Technologies | TN, India | 10000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-18 | [Apply](https://in.indeed.com/viewjob?jk=7b837080ca7e8d62) |
 | Full Stack Development | Busigrow | Work from home | ₹ 3,001 - 5,001 /month (yes) | Internshala | 2026-12-17 | [Apply](https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-busigrow1797519712) |
 | Mobile App Testing | NTM Labs | Work from home | ₹ 1,000 - 1,500 /month (yes) | Internshala | 2026-12-17 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-mobile-app-testing-internship-at-ntm-labs1797513389) |
 | Marketing and Research Intern | Sunstone Education | Ghaziabad, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-17 | [Apply](https://www.naukri.com/job-listings-marketing-and-research-intern-sunstone-education-ghaziabad-0-to-1-years-171226033424) |
@@ -423,9 +414,6 @@ _Updated 2026-12-22 22:35 UTC · 545 active · 15 new this run · 3448 raw listi
 | .NET (C#) Developer Intern / Paid Internship | Sunhive Solutions | Bengaluru, India | 12000.0-12000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-15 | [Apply](https://www.naukri.com/job-listings-net-c-developer-intern-paid-internship-sunhive-solutions-bengaluru-0-to-1-years-151226037844) |
 | Software Engineer Intern | Seismic Software | Hyderabad, India | 100000.0-100000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-15 | [Apply](https://www.naukri.com/job-listings-software-engineer-intern-seismic-software-hyderabad-0-to-1-years-151226013868) |
 | Java Backend Developer Intern | Sunhive Solutions | Bengaluru, India | 12000.0-12000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-15 | [Apply](https://www.naukri.com/job-listings-java-backend-developer-intern-sunhive-solutions-bengaluru-0-to-1-years-151226036404) |
-| Associate Research Intern | Codelance Solutions | Gurugram, India | 8000.0-8000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-15 | [Apply](https://www.naukri.com/job-listings-associate-research-intern-codelance-solutions-gurugram-0-to-1-years-151226031545) |
-| Junior Design Engineer | Nxtek Yantra | Vadodara, India | 25000.0-25000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-15 | [Apply](https://www.naukri.com/job-listings-junior-design-engineer-nxtek-yantra-pvt-ltd-vadodara-0-to-1-years-151226017912) |
-| QA Intern | SiamComputing | Chennai, India | 5000.0-5000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-15 | [Apply](https://www.naukri.com/job-listings-qa-intern-siamcomputing-chennai-0-to-1-years-151226012937) |
 
 ## Source health
 
@@ -435,14 +423,14 @@ _Updated 2026-12-22 22:35 UTC · 545 active · 15 new this run · 3448 raw listi
 - **weworkremotely**: 125 fetched → 0 matched
 - **himalayas**: 100 fetched → 0 matched
 - **arbeitnow**: 900 fetched → 0 matched
-- **jobicy**: 115 fetched → 1 matched
-- **hn_whoishiring**: 396 fetched → 0 matched
+- **jobicy**: 112 fetched → 1 matched
+- **hn_whoishiring**: 397 fetched → 0 matched
 - **reddit**: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/forhire/new/.rss) → 0 matched
 - **telegram**: 98 fetched → 15 matched
 - **internshala**: 512 fetched → 39 matched
 - **unstop**: FAILED (HTTPError: 403 Client Error: Forbidden for url: https://unstop.com/api/public/opportunity/s) → 0 matched
 - **yc**: 36 fetched → 0 matched
-- **jobspy**: 664 fetched → 117 matched
+- **jobspy**: 688 fetched → 97 matched
 - **rss**: 0 fetched → 0 matched
 - **interndoor**: 0 fetched → 0 matched
 - **wellfound**: 0 fetched → 0 matched
