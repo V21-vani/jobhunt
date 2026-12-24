@@ -1,31 +1,21 @@
 # Fresh remote & paid internships / jobs
 
-_Updated 2026-12-23 22:23 UTC · 588 active · 15 new this run · 3095 raw listings scanned_
+_Updated 2026-12-24 03:56 UTC · 577 active · 3 new this run · 3303 raw listings scanned_
 
 ## New this run
 
 | Role | Company | Location | Pay (paid?) | Source | Posted | Apply |
 |---|---|---|---|---|---|---|
-| Artificial Intelligence (AI) | Agrim Intelligence Actively hiring | Work from home | ₹ 8,000 - 12,000 /month (yes) | Internshala | 2026-12-23 | [Apply](https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-agrim-intelligence1798053793) |
-| Course Developer (Mastering Artificial Intelligence) | SelfCode Academy Actively hiring | Work from home | ₹ 10,000 - 20,000 lump sum (yes) | Internshala | 2026-12-23 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-course-developer-mastering-artificial-intelligence-internship-at-selfcode-academy1798029352) |
-| Content Writing | Afflatus Web Technology Private Limited | Work from home | ₹ 5,000 /month (yes) | Internshala | 2026-12-23 | [Apply](https://internshala.com/internship/detail/work-from-home-content-writing-internship-at-afflatus-web-technology-private-limited1798043314) |
-| 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-12-23 | [Apply](https://freshershunt.in/phoenix-off-campus-drive-2027/) |
-| 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-12-23 | [Apply](https://freshershunt.in/johnson-controls-internship-2027/) |
-| 👨‍💻 |  | - | - (yes) | Telegram/fresheroffcampus | 2026-12-23 | [Apply](https://www.fresheroffcampus.com/paypal-off-campus-intern/) |
-| 🚨 |  | - | - (yes) | Telegram/freshershunt | 2026-12-23 | [Apply](https://freshershunt.in/paypal-internship-2027/) |
-| Software Development Intern | Thathvamasi Business Solutions Pvt Ltd | TN, India | 5000.0-7000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-23 | [Apply](https://in.indeed.com/viewjob?jk=1cf70115651b609d) |
-| HR Intern | Allo Innoware | Remote, India | 8000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-23 | [Apply](https://in.indeed.com/viewjob?jk=e16eb8eaa8d5a896) |
-| Network Engineer Intern | Core Net Placement Services | HR, India | 10000.0-18000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-23 | [Apply](https://in.indeed.com/viewjob?jk=26fbd4d227027392) |
-| Maintenance Engineer Trainee | Mateshwari Urban Transport Solutions Pvt. Ltd. | MH, India | 12000.0-22000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-23 | [Apply](https://in.indeed.com/viewjob?jk=fb4d3b2b5c4a9794) |
-| Paid Search Associate Planner | EVERSANA | US Only | $55000-65000 (yes) | RemoteOK | 2026-12-22 | [Apply](https://remoteOK.com/remote-jobs/remote-paid-search-associate-planner-eversana-1139416) |
-| SEO Automation Intern (API & Data Integration) – Paid Internship | S M Consultants | Remote, India | - (yes) | jobspy/indeed | 2026-12-22 | [Apply](https://in.indeed.com/viewjob?jk=2a40fd8f1d1bfb55) |
-| HR Intern | Kitakaturi Designs Pvt. Ltd. | TS, India | 5000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-21 | [Apply](https://in.indeed.com/viewjob?jk=cfcc48ac0a12b9c1) |
-| Mechanical Intern (AUTO CAD ) | Aartech Solonics Limited | MP, India | 5000.0-5000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=6f91eb7239095b10) |
+| Market Research Intern | Fiber Connect | Kota, India | 10000.0-10000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-24 | [Apply](https://www.naukri.com/job-listings-market-research-intern-fiber-connect-kota-0-to-1-years-231226031659) |
+| Intern - Video Editor & AI Creative | TATA 1 MG | Gurugram, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-24 | [Apply](https://www.naukri.com/job-listings-intern-video-editor-ai-creative-tata-1-mg-gurugram-0-to-1-years-170926035323) |
+| Trainee Mechanical Product Design Engineers Hyderabad | MYTECHLEARN | TS, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-23 | [Apply](https://in.indeed.com/viewjob?jk=5f465b69173d81f3) |
 
 ## All active (newest first)
 
 | Role | Company | Location | Pay (paid?) | Source | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Market Research Intern | Fiber Connect | Kota, India | 10000.0-10000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-24 | [Apply](https://www.naukri.com/job-listings-market-research-intern-fiber-connect-kota-0-to-1-years-231226031659) |
+| Intern - Video Editor & AI Creative | TATA 1 MG | Gurugram, India | 15000.0-15000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-24 | [Apply](https://www.naukri.com/job-listings-intern-video-editor-ai-creative-tata-1-mg-gurugram-0-to-1-years-170926035323) |
 | Artificial Intelligence (AI) | Agrim Intelligence Actively hiring | Work from home | ₹ 8,000 - 12,000 /month (yes) | Internshala | 2026-12-23 | [Apply](https://internshala.com/internship/detail/work-from-home-artificial-intelligence-ai-internship-at-agrim-intelligence1798053793) |
 | Course Developer (Mastering Artificial Intelligence) | SelfCode Academy Actively hiring | Work from home | ₹ 10,000 - 20,000 lump sum (yes) | Internshala | 2026-12-23 | [Apply](https://internshala.com/internship/detail/work-from-home-part-time-course-developer-mastering-artificial-intelligence-internship-at-selfcode-academy1798029352) |
 | Content Writing | Afflatus Web Technology Private Limited | Work from home | ₹ 5,000 /month (yes) | Internshala | 2026-12-23 | [Apply](https://internshala.com/internship/detail/work-from-home-content-writing-internship-at-afflatus-web-technology-private-limited1798043314) |
@@ -87,6 +77,7 @@ _Updated 2026-12-23 22:23 UTC · 588 active · 15 new this run · 3095 raw listi
 | HR Intern | Allo Innoware | Remote, India | 8000.0-12000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-23 | [Apply](https://in.indeed.com/viewjob?jk=e16eb8eaa8d5a896) |
 | Network Engineer Intern | Core Net Placement Services | HR, India | 10000.0-18000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-23 | [Apply](https://in.indeed.com/viewjob?jk=26fbd4d227027392) |
 | Maintenance Engineer Trainee | Mateshwari Urban Transport Solutions Pvt. Ltd. | MH, India | 12000.0-22000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-23 | [Apply](https://in.indeed.com/viewjob?jk=fb4d3b2b5c4a9794) |
+| Trainee Mechanical Product Design Engineers Hyderabad | MYTECHLEARN | TS, India | 15000.0-20000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-23 | [Apply](https://in.indeed.com/viewjob?jk=5f465b69173d81f3) |
 | Intern Software Engineer | RoYo AI Labs Pvt Ltd | Nagpur, India | 5000.0-5000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-intern-software-engineer-royo-ai-labs-pvt-ltd-nagpur-0-to-1-years-221226023601) |
 | Data Annotation Intern | Spritle Software | Chennai, India | 8000.0-8000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-data-annotation-intern-spritle-software-chennai-0-to-1-years-221226031768) |
 | Sales Intern (AI or ML background) | Whirlpool | Gurugram(Sector 44), India | 12000.0-12000.0 INR/monthly (yes) | jobspy/naukri | 2026-12-22 | [Apply](https://www.naukri.com/job-listings-sales-intern-ai-or-ml-background-whirlpool-of-india-limited-gurugram-0-to-1-years-221226025391) |
@@ -423,26 +414,23 @@ _Updated 2026-12-23 22:23 UTC · 588 active · 15 new this run · 3095 raw listi
 | Civil Engineer Intern | SHREE PARAMHANS ENTERPRISE AND BUILDERS | RJ, India | 5000.0-15000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=8f7fc14e2cbccdf2) |
 | Social Media Intern | Mad Influence | UP, India | 9000.0-10000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=d7f508acf88a14e7) |
 | Electrical Engineer intern (AUTO CAD ) | Aartech Solonics Limited | MP, India | 5000.0-5000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=7ce4cf538d9b660d) |
-| Mechanical Intern (AUTO CAD ) | Aartech Solonics Limited | MP, India | 5000.0-5000.0 INR/monthly (yes) | jobspy/indeed | 2026-12-17 | [Apply](https://in.indeed.com/viewjob?jk=6f91eb7239095b10) |
-| Data Science Trainee - Python & ML Training | Nucot | Bengaluru, India | 49999.0-49999.0 INR/monthly (yes) | jobspy/naukri | 2026-12-16 | [Apply](https://www.naukri.com/job-listings-data-science-trainee-python-ml-training-nucot-bengaluru-0-to-1-years-161226501470) |
-| Amazon Is Hiring For System Development Engineer I, Transportation Financial System |  | - | - (yes) | Telegram/internfreak | 2026-12-16 | [Apply](https://atoz.amazon/en-us/jobs/job/10628226) |
 
 ## Source health
 
-- **amazon**: 74 fetched → 0 matched
+- **amazon**: 73 fetched → 0 matched
 - **remotive**: 60 fetched → 0 matched
 - **remoteok**: 100 fetched → 1 matched
 - **weworkremotely**: 125 fetched → 0 matched
 - **himalayas**: 100 fetched → 0 matched
 - **arbeitnow**: 900 fetched → 0 matched
-- **jobicy**: 115 fetched → 1 matched
+- **jobicy**: 115 fetched → 0 matched
 - **hn_whoishiring**: 396 fetched → 0 matched
 - **reddit**: FAILED (HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/forhire/new/.rss) → 0 matched
-- **telegram**: 98 fetched → 15 matched
-- **internshala**: 518 fetched → 43 matched
+- **telegram**: 98 fetched → 14 matched
+- **internshala**: 518 fetched → 44 matched
 - **unstop**: FAILED (HTTPError: 403 Client Error: Forbidden for url: https://unstop.com/api/public/opportunity/s) → 0 matched
 - **yc**: 35 fetched → 0 matched
-- **jobspy**: 310 fetched → 102 matched
+- **jobspy**: 518 fetched → 102 matched
 - **rss**: 0 fetched → 0 matched
 - **interndoor**: 0 fetched → 0 matched
 - **wellfound**: 0 fetched → 0 matched
@@ -450,4 +438,4 @@ _Updated 2026-12-23 22:23 UTC · 588 active · 15 new this run · 3095 raw listi
 - **twitter**: 0 fetched → 0 matched
 - **linkedin_groups**: 0 fetched → 0 matched
 - **angellist**: 0 fetched → 0 matched
-- **ats**: 67/67 boards read, 0 newly dead, 4 known-dead skipped, 0 errors, 1 workday sites, 264 title-matched postings; 71 companies tracked → 0 matched
+- **ats**: 67/67 boards read, 0 newly dead, 4 known-dead skipped, 0 errors, 1 workday sites, 265 title-matched postings; 71 companies tracked → 0 matched
